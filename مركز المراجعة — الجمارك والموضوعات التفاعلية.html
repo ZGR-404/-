@@ -1,0 +1,1077 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0d4968" />
+    <meta name="description" content="مركز مراجعة تفاعلي حول الجمارك المغربية والانتقال الرقمي والبذلة الرسمية لموظفي الجمارك، مع ملخصات وبنوك أسئلة." />
+    <title>مركز المراجعة — الجمارك والموضوعات التفاعلية</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>:root {
+  --ink: #112f40;
+  --navy: #0b3f5b;
+  --blue: #0f668b;
+  --blue-bright: #1490bb;
+  --sky: #d7edf1;
+  --cream: #f6f3ec;
+  --sand: #ead7b7;
+  --gold: #e1a94c;
+  --muted: #6c7b83;
+  --line: rgba(17, 47, 64, .14);
+  --white: #fffdf8;
+  --shadow: 0 22px 60px rgba(13, 52, 70, .12);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: var(--ink); background: var(--cream); font-family: 'Cairo', 'IBM Plex Sans Arabic', Tahoma, sans-serif; line-height: 1.7; overflow-x: hidden; }
+body::selection { background: var(--gold); color: var(--ink); }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; }
+.container { width: min(1180px, calc(100% - 72px)); margin: 0 auto; }
+.noise { position: fixed; inset: 0; pointer-events: none; z-index: 10; opacity: .026; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E"); }
+.site-header { position: sticky; top: 0; z-index: 20; background: rgba(246, 243, 236, .88); backdrop-filter: blur(18px); border-bottom: 1px solid rgba(17, 47, 64, .08); }
+.header-inner, .footer-inner { display: flex; align-items: center; justify-content: space-between; min-height: 82px; }
+.brand { display: inline-flex; gap: 12px; align-items: center; }
+.brand-mark { width: 36px; height: 36px; display: flex; align-items: flex-end; gap: 4px; padding: 7px; border-radius: 10px 10px 14px 14px; background: var(--navy); transform: rotate(-2deg); }
+.brand-mark span { display: block; width: 5px; background: var(--gold); border-radius: 8px 8px 2px 2px; }
+.brand-mark span:nth-child(1) { height: 11px; }.brand-mark span:nth-child(2) { height: 18px; }.brand-mark span:nth-child(3) { height: 14px; }
+.brand-copy { display: grid; line-height: 1.2; }.brand-copy strong { font-size: 13px; font-weight: 800; letter-spacing: -.03em; }.brand-copy small { color: var(--muted); font-size: 9px; margin-top: 4px; letter-spacing: .04em; }
+.main-nav { display: flex; align-items: center; gap: 32px; color: #556871; font-size: 13px; font-weight: 600; }.main-nav a { transition: color .2s ease; }.main-nav a:hover { color: var(--blue); }.main-nav .nav-quiz { color: var(--blue); }.nav-quiz span { display: inline-block; margin-right: 5px; direction: ltr; }.menu-toggle { display: none; border: 0; background: transparent; color: var(--navy); font-size: 25px; cursor: pointer; }
+.hero { min-height: 650px; display: grid; grid-template-columns: 1.08fr .92fr; align-items: center; gap: 80px; position: relative; padding-top: 45px; padding-bottom: 75px; }.hero-content { position: relative; z-index: 2; }.eyebrow, .overline { display: inline-flex; align-items: center; gap: 8px; color: var(--blue); font-size: 11px; letter-spacing: .06em; font-weight: 700; }.eyebrow-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 6px rgba(225, 169, 76, .14); }
+h1, h2, h3, p { margin-top: 0; }h1 { font-size: clamp(45px, 6vw, 75px); line-height: 1.13; letter-spacing: -.065em; margin: 26px 0 22px; font-weight: 800; }.hero h1 em { color: var(--blue); font-style: normal; }.hero-lead { color: var(--muted); max-width: 470px; font-size: 15px; line-height: 2; }.hero-actions { display: flex; align-items: center; gap: 28px; margin-top: 34px; }.button { display: inline-flex; align-items: center; justify-content: center; gap: 17px; border: 0; border-radius: 8px; padding: 14px 22px; cursor: pointer; font-weight: 700; font-size: 13px; transition: transform .25s ease, box-shadow .25s ease, background .25s ease; }.button:hover { transform: translateY(-2px); }.button-primary { color: white; background: var(--blue); box-shadow: 0 10px 24px rgba(15, 102, 139, .2); }.button-primary:hover { background: var(--navy); box-shadow: 0 14px 30px rgba(15, 102, 139, .26); }.button span { direction: ltr; font-size: 19px; line-height: .7; }.text-link { color: var(--ink); font-size: 13px; font-weight: 700; }.text-link span { color: var(--blue); margin-right: 8px; font-size: 20px; }
+.hero-card { min-height: 395px; color: var(--white); padding: 30px 33px; position: relative; overflow: hidden; border-radius: 18px; background: linear-gradient(145deg, #0d5274 0%, #082f49 100%); box-shadow: var(--shadow); }.hero-card::before { content: ''; position: absolute; width: 260px; height: 260px; border: 1px solid rgba(255,255,255,.12); border-radius: 50%; left: -85px; bottom: -115px; }.hero-card::after { content: ''; position: absolute; width: 300px; height: 300px; border: 1px solid rgba(225,169,76,.25); border-radius: 50%; right: -125px; top: -115px; }.card-topline, .card-footer { display: flex; align-items: center; justify-content: space-between; position: relative; z-index: 2; color: rgba(255,255,255,.64); font-size: 10px; letter-spacing: .08em; }.card-topline span:first-child { color: var(--gold); font-size: 13px; font-weight: 700; }.seal { width: 74px; height: 74px; display: grid; place-items: center; align-content: center; border: 1px solid rgba(225,169,76,.65); border-radius: 50%; color: var(--gold); margin: 36px auto 14px; position: relative; z-index: 2; }.seal::before { content: ''; position: absolute; inset: 5px; border: 1px dashed rgba(225,169,76,.5); border-radius: 50%; }.seal span { font-family: Georgia, serif; font-size: 18px; line-height: 1; }.seal small { font-size: 7px; margin-top: 4px; letter-spacing: .15em; }.quote-mark { color: var(--gold); font-family: Georgia, serif; font-size: 70px; line-height: .45; height: 18px; position: relative; z-index: 2; }.hero-card blockquote { position: relative; z-index: 2; font-size: 21px; line-height: 1.75; margin: 11px 0 14px; }.hero-card blockquote strong { color: var(--gold); font-weight: 700; }.card-rule { height: 1px; background: rgba(255,255,255,.18); position: relative; z-index: 2; }.hero-card p { color: rgba(255,255,255,.68); font-size: 11px; line-height: 1.9; margin: 14px 0 30px; position: relative; z-index: 2; }.card-footer { border-top: 1px solid rgba(255,255,255,.15); padding-top: 15px; }.arrow-circle { width: 23px; height: 23px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.35); border-radius: 50%; color: var(--gold); direction: ltr; }
+.hero-orbit { position: absolute; border-radius: 50%; border: 1px solid rgba(20, 144, 187, .11); pointer-events: none; }.orbit-one { width: 580px; height: 580px; top: 6px; right: -225px; }.orbit-two { width: 360px; height: 360px; top: 115px; right: -115px; }.orbit-two::after { content: ''; position: absolute; width: 7px; height: 7px; border-radius: 50%; background: var(--gold); right: 51px; top: 10px; }
+.stats-strip { background: var(--navy); color: white; }.stats-grid { min-height: 125px; display: grid; grid-template-columns: 1.4fr repeat(4, 1fr); align-items: center; gap: 25px; }.section-kicker { color: var(--gold); font-size: 11px; font-weight: 700; letter-spacing: .08em; }.stat { border-right: 1px solid rgba(255,255,255,.18); padding-right: 24px; display: grid; gap: 2px; }.stat strong { color: var(--gold); font-family: Georgia, serif; direction: ltr; font-size: 38px; line-height: 1; letter-spacing: -.06em; }.stat span { color: rgba(255,255,255,.68); font-size: 10px; }
+.section { padding-top: 116px; padding-bottom: 116px; }.section-heading, .quiz-header { display: flex; justify-content: space-between; align-items: end; gap: 70px; margin-bottom: 60px; }.section-heading h2, .quiz-header h2 { font-size: clamp(36px, 5vw, 55px); line-height: 1.2; letter-spacing: -.07em; margin: 14px 0 0; }.section-heading h2 span, .quiz-header h2 span { color: var(--blue); }.section-heading > p, .quiz-header > p { max-width: 335px; color: var(--muted); font-size: 13px; line-height: 2; margin-bottom: 4px; }.insight-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }.insight-card { min-height: 275px; padding: 28px 28px 24px; border-radius: 13px; position: relative; overflow: hidden; }.dark-card { background: var(--navy); color: white; }.light-card { background: #e4eff0; }.accent-card { background: var(--sand); }.insight-card::after { content: ''; width: 190px; height: 190px; border: 1px solid rgba(255,255,255,.15); border-radius: 50%; position: absolute; left: -80px; bottom: -100px; }.light-card::after, .accent-card::after { border-color: rgba(17,47,64,.09); }.icon-badge { width: 32px; height: 32px; display: grid; place-items: center; border-radius: 8px; background: rgba(255,255,255,.14); color: var(--gold); font-size: 20px; direction: ltr; }.icon-gold { background: rgba(15,102,139,.11); color: var(--blue); }.card-index { color: rgba(255,255,255,.48); font-size: 10px; position: absolute; left: 28px; top: 33px; direction: ltr; }.light-card .card-index, .accent-card .card-index { color: rgba(17,47,64,.42); }.insight-card h3 { margin: 43px 0 11px; font-size: 21px; }.insight-card p { color: rgba(255,255,255,.67); font-size: 12px; line-height: 2; max-width: 250px; }.light-card p, .accent-card p { color: rgba(17,47,64,.65); }.insight-card a { position: absolute; bottom: 23px; font-size: 11px; color: var(--gold); font-weight: 700; }.light-card a, .accent-card a { color: var(--blue); }.insight-card a span { direction: ltr; display: inline-block; margin-right: 7px; font-size: 16px; }
+.timeline-section { background: #edf2f0; }.section-heading.compact { margin-bottom: 68px; }.timeline { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; position: relative; }.timeline-line { height: 1px; background: rgba(17,47,64,.2); top: 67px; right: 4%; left: 4%; position: absolute; }.timeline-item { position: relative; padding-top: 23px; }.year { color: var(--blue); font-family: Georgia, serif; font-size: 30px; font-weight: 700; direction: ltr; display: block; }.timeline-dot { display: block; width: 13px; height: 13px; border-radius: 50%; background: var(--gold); border: 3px solid #edf2f0; box-shadow: 0 0 0 1px var(--gold); margin: 17px 0 26px; position: relative; z-index: 2; }.timeline-item:nth-of-type(3) .timeline-dot { background: var(--blue); box-shadow: 0 0 0 1px var(--blue); }.timeline-item h3 { font-size: 16px; margin-bottom: 9px; }.timeline-item p { max-width: 190px; font-size: 11px; color: var(--muted); line-height: 1.9; }
+.structure-section { padding-bottom: 132px; }.structure-layout { display: grid; grid-template-columns: 1.05fr .95fr; gap: 75px; align-items: stretch; }.map-panel { min-height: 440px; position: relative; overflow: hidden; border-radius: 15px; background: #cfe7e8; }.map-grid { position: absolute; inset: 0; opacity: .4; background-image: linear-gradient(rgba(15,102,139,.12) 1px, transparent 1px), linear-gradient(90deg, rgba(15,102,139,.12) 1px, transparent 1px); background-size: 30px 30px; transform: rotate(-8deg) scale(1.5); }.map-swoosh { position: absolute; border: 2px solid rgba(15,102,139,.38); border-left-color: transparent; border-bottom-color: transparent; border-radius: 50%; transform: rotate(21deg); }.swoosh-one { width: 420px; height: 480px; right: 15%; top: -20px; }.swoosh-two { width: 370px; height: 410px; right: 28%; top: 20px; border-color: rgba(225,169,76,.7); border-left-color: transparent; border-bottom-color: transparent; }.map-panel::after { content: 'المغرب'; position: absolute; font-family: Georgia, serif; font-size: 70px; color: rgba(255,255,255,.38); left: 34px; bottom: 38px; transform: rotate(-15deg); }.map-label { position: absolute; color: var(--navy); font-size: 12px; font-weight: 800; z-index: 2; }.map-label small { display: block; color: var(--muted); font-size: 9px; font-weight: 500; }.label-north { top: 72px; right: 35%; }.label-east { top: 180px; right: 13%; }.label-south { bottom: 92px; right: 43%; }.map-pin { position: absolute; color: var(--blue); z-index: 2; text-shadow: 0 0 0 7px rgba(20,144,187,.13); font-size: 19px; }.pin-north { top: 119px; right: 49%; }.pin-east { top: 226px; right: 24%; }.pin-south { bottom: 133px; right: 52%; }.map-caption { position: absolute; left: 27px; top: 24px; display: grid; font-size: 9px; color: var(--blue); z-index: 2; }.map-caption strong { font-size: 11px; color: var(--navy); }.structure-list { display: grid; align-content: start; gap: 0; }.structure-row { display: grid; grid-template-columns: 42px 1fr; gap: 20px; padding: 16px 0; border-bottom: 1px solid var(--line); }.row-number { color: var(--gold); font-family: Georgia, serif; font-size: 22px; direction: ltr; }.structure-row strong { display: block; font-size: 13px; margin-bottom: 3px; }.structure-row p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.8; }.structure-row small { font-size: 10px; }.brigade-note { display: flex; gap: 14px; margin-top: 23px; padding: 17px; background: #f0eadf; border-radius: 9px; }.note-icon { color: var(--gold); font-size: 18px; }.brigade-note p { font-size: 11px; margin: 0; color: #5e665f; line-height: 1.9; }.brigade-note strong { color: var(--ink); }
+.missions-section { color: white; background: var(--navy); position: relative; overflow: hidden; }.missions-section::before { content: ''; position: absolute; width: 680px; height: 680px; border: 1px solid rgba(255,255,255,.06); border-radius: 50%; right: -300px; top: -250px; }.light-heading h2 span { color: var(--gold); }.light-heading > p { color: rgba(255,255,255,.6); }.mission-grid { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid rgba(255,255,255,.18); border-right: 1px solid rgba(255,255,255,.18); }.mission-item { min-height: 170px; padding: 25px 26px; border-left: 1px solid rgba(255,255,255,.18); border-bottom: 1px solid rgba(255,255,255,.18); }.mission-item > span { color: var(--gold); font-family: Georgia, serif; font-size: 17px; direction: ltr; }.mission-item h3 { font-size: 16px; margin: 22px 0 5px; }.mission-item p { max-width: 250px; color: rgba(255,255,255,.56); font-size: 11px; line-height: 1.9; }.inspector-banner { display: flex; align-items: center; justify-content: space-between; gap: 40px; margin-top: 60px; padding: 30px 35px; border: 1px solid rgba(225,169,76,.55); border-radius: 12px; background: rgba(225,169,76,.06); }.inspector-banner h3 { color: var(--gold); font-size: 23px; margin: 9px 0 0; }.inspector-banner .overline { color: rgba(255,255,255,.54); }.inspector-pills { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 8px; max-width: 520px; }.inspector-pills span { padding: 8px 12px; color: rgba(255,255,255,.76); border: 1px solid rgba(255,255,255,.16); border-radius: 99px; font-size: 10px; }
+.quiz-section { padding-top: 135px; padding-bottom: 90px; }.quiz-header { margin-bottom: 42px; }.quiz-shell { max-width: 900px; margin: 0 auto; padding: 37px 42px 39px; background: var(--white); border: 1px solid rgba(17,47,64,.08); border-radius: 15px; box-shadow: 0 18px 50px rgba(17,47,64,.07); }.quiz-meta { display: flex; justify-content: space-between; align-items: center; color: var(--blue); font-size: 12px; font-weight: 700; }.quiz-meta b { color: var(--muted); font-weight: 500; }.progress-track { height: 5px; background: #e4ebeb; margin: 17px 0 38px; border-radius: 99px; overflow: hidden; }.progress-bar { height: 100%; width: 10%; border-radius: inherit; background: linear-gradient(90deg, var(--gold), var(--blue-bright)); transition: width .35s ease; }.quiz-content { min-height: 230px; }.question-tag { color: var(--gold); font-size: 10px; letter-spacing: .08em; font-weight: 700; }.question-text { font-size: 23px; line-height: 1.7; margin: 12px 0 25px; letter-spacing: -.03em; }.options { display: grid; grid-template-columns: 1fr 1fr; gap: 11px; }.option { border: 1px solid #dbe4e4; color: var(--ink); border-radius: 8px; background: transparent; text-align: right; padding: 14px 16px; cursor: pointer; display: flex; align-items: center; gap: 12px; font-size: 12px; transition: border .2s ease, background .2s ease, color .2s ease; }.option:hover { border-color: var(--blue-bright); background: #f1f8f8; }.option-letter { display: grid; place-items: center; width: 25px; height: 25px; flex: 0 0 25px; border-radius: 6px; background: #edf3f3; color: var(--blue); font-size: 11px; font-weight: 800; direction: ltr; }.option.correct { color: #187055; border-color: #5fb997; background: #e9f7ef; }.option.correct .option-letter { color: white; background: #43a276; }.option.wrong { color: #a14f4a; border-color: #e0a09a; background: #fff1ef; }.option.wrong .option-letter { color: white; background: #cc766c; }.option:disabled { cursor: default; }.feedback { padding: 12px 15px; margin-top: 19px; border-radius: 7px; font-size: 11px; line-height: 1.8; }.feedback.good { color: #187055; background: #e9f7ef; }.feedback.bad { color: #a14f4a; background: #fff1ef; }.quiz-actions { display: flex; align-items: center; gap: 15px; margin-top: 28px; }.quiz-actions .button { min-width: 160px; }.button:disabled { opacity: .45; cursor: not-allowed; transform: none; box-shadow: none; }.button-ghost { color: var(--blue); background: transparent; border: 1px solid rgba(15,102,139,.3); }.quiz-result { text-align: center; padding: 23px 10px 4px; }.result-ring { width: 105px; height: 105px; display: grid; place-items: center; margin: 4px auto 16px; border-radius: 50%; border: 9px solid #dcefed; outline: 1px solid var(--gold); outline-offset: -1px; }.result-ring strong { display: block; font-family: Georgia, serif; font-size: 33px; color: var(--blue); direction: ltr; line-height: 1; }.result-ring small { display: block; color: var(--muted); font-size: 9px; }.quiz-result h3 { font-size: 21px; margin-bottom: 5px; }.quiz-result p { color: var(--muted); font-size: 12px; }.source-note { text-align: center; color: #8a9598; font-size: 10px; margin-top: 28px; }
+.site-footer { background: #e6ece9; border-top: 1px solid rgba(17,47,64,.08); }.footer-inner { min-height: 125px; }.footer-inner p { color: var(--muted); font-size: 11px; margin: 0; }.to-top { color: var(--blue); font-size: 11px; font-weight: 700; }
+@media (max-width: 900px) { .container { width: min(100% - 42px, 680px); }.main-nav { gap: 16px; }.hero { grid-template-columns: 1fr; gap: 40px; padding-top: 70px; }.hero-card { max-width: 510px; }.hero-orbit { display: none; }.stats-grid { grid-template-columns: repeat(4, 1fr); gap: 12px; padding: 22px 0; }.section-kicker { grid-column: 1 / -1; }.stat { padding-right: 10px; }.stat strong { font-size: 31px; }.section-heading, .quiz-header { align-items: start; gap: 28px; flex-direction: column; }.section-heading { margin-bottom: 40px; }.section-heading > p, .quiz-header > p { max-width: 500px; }.structure-layout { grid-template-columns: 1fr; gap: 38px; }.map-panel { min-height: 350px; }.mission-grid { grid-template-columns: repeat(2, 1fr); }.inspector-banner { align-items: start; flex-direction: column; }.footer-inner { gap: 20px; flex-wrap: wrap; padding: 25px 0; } }
+@media (max-width: 620px) { .container { width: calc(100% - 32px); }.header-inner { min-height: 70px; }.main-nav { display: none; position: absolute; inset: 70px 16px auto; padding: 16px; flex-direction: column; align-items: stretch; gap: 0; border-radius: 10px; background: var(--white); box-shadow: var(--shadow); }.main-nav.open { display: flex; }.main-nav a { padding: 10px; border-bottom: 1px solid var(--line); }.main-nav a:last-child { border: 0; }.menu-toggle { display: block; }.hero { min-height: 0; padding-top: 48px; padding-bottom: 56px; }.hero h1 { font-size: 43px; }.hero-lead { font-size: 13px; }.hero-actions { gap: 18px; }.hero-card { padding: 25px; min-height: 365px; }.hero-card blockquote { font-size: 18px; }.stats-grid { grid-template-columns: repeat(2, 1fr); padding: 25px 0; gap: 20px 12px; }.section { padding-top: 78px; padding-bottom: 78px; }.section-heading h2, .quiz-header h2 { font-size: 39px; }.insight-grid, .timeline { grid-template-columns: 1fr; }.insight-card { min-height: 245px; }.timeline { gap: 24px; }.timeline-line { right: auto; left: 7px; top: 52px; bottom: 50px; width: 1px; height: auto; }.timeline-item { display: grid; grid-template-columns: 78px 1fr; gap: 7px; padding-top: 0; }.timeline-dot { grid-column: 1; grid-row: 1 / 3; margin: 14px 0 0; }.timeline-item .year { grid-column: 1; grid-row: 1; font-size: 23px; margin-right: 28px; }.timeline-item > div { grid-column: 2; grid-row: 1 / 3; }.timeline-item h3 { margin: 2px 0 4px; }.map-panel { min-height: 300px; }.map-panel::after { font-size: 50px; }.mission-grid { grid-template-columns: 1fr; }.mission-item { min-height: 135px; }.inspector-banner { margin-top: 35px; padding: 24px; }.inspector-pills { gap: 6px; }.quiz-section { padding-top: 83px; }.quiz-shell { padding: 24px 18px 27px; }.question-text { font-size: 19px; }.options { grid-template-columns: 1fr; }.quiz-actions { margin-top: 23px; }.footer-inner { align-items: start; flex-direction: column; }.footer-inner p { order: 3; } }
+
+.batch-heading { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-bottom: 20px; margin-bottom: 18px; border-bottom: 1px solid var(--line); }
+.batch-heading > div { display: grid; gap: 2px; }
+.batch-label { color: var(--gold); font-size: 10px; font-weight: 800; letter-spacing: .08em; }
+.batch-heading strong { color: var(--navy); font-size: 15px; }
+.batch-total { color: var(--muted); font-size: 11px; }
+.batch-select { display: grid; grid-template-columns: repeat(6, 1fr); gap: 7px; margin-bottom: 28px; }
+.batch-button { display: grid; gap: 2px; padding: 10px 7px; border: 1px solid #dce6e5; border-radius: 8px; background: #f8faf8; color: var(--muted); cursor: pointer; font-size: 10px; line-height: 1.4; transition: .2s ease; }
+.batch-button span { color: var(--blue); direction: ltr; font-family: Georgia, serif; font-size: 15px; font-weight: 700; }
+.batch-button:hover { border-color: var(--blue-bright); transform: translateY(-1px); }
+.batch-button.active { color: white; border-color: var(--blue); background: var(--blue); box-shadow: 0 7px 16px rgba(15,102,139,.18); }
+.batch-button.active span { color: var(--gold); }
+.batch-result-note { color: var(--blue) !important; font-size: 10px !important; }
+@media (max-width: 620px) { .batch-heading { align-items: flex-start; flex-direction: column; gap: 5px; }.batch-select { grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 22px; }.batch-button { padding: 8px 5px; font-size: 9px; }.batch-heading strong { font-size: 13px; }.batch-total { font-size: 10px; } }
+
+
+[hidden] { display: none !important; }
+.home-view { min-height: calc(100vh - 82px); padding: 98px 0 115px; position: relative; }.home-view::after { content: '02'; position: absolute; top: 56px; left: 2%; color: rgba(15,102,139,.055); font: 800 210px/1 Georgia, serif; direction: ltr; pointer-events: none; }.home-kicker { display: inline-flex; align-items: center; gap: 10px; color: var(--blue); font-size: 11px; font-weight: 800; letter-spacing: .06em; }.home-view h1 { position: relative; z-index: 1; max-width: 720px; font-size: clamp(50px, 8vw, 92px); margin: 30px 0 18px; }.home-view h1 em { color: var(--blue); font-style: normal; }.home-lead { max-width: 470px; color: var(--muted); font-size: 14px; line-height: 2; }.topic-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 58px; position: relative; z-index: 1; }.topic-card { min-height: 285px; padding: 28px 30px 25px; border: 0; border-radius: 15px; color: white; text-align: right; position: relative; overflow: hidden; cursor: pointer; transition: transform .25s ease, box-shadow .25s ease; }.topic-card:hover { transform: translateY(-5px); box-shadow: var(--shadow); }.topic-card::after { content: ''; position: absolute; width: 300px; height: 300px; border: 1px solid rgba(255,255,255,.16); border-radius: 50%; left: -120px; bottom: -180px; }.customs-topic { background: linear-gradient(145deg, #0d5274, #082f49); }.digital-topic { color: var(--ink); background: linear-gradient(145deg, #e9d8b9, #d1e9e9); }.topic-number { position: absolute; top: 28px; left: 30px; color: rgba(255,255,255,.55); font: 700 12px Georgia, serif; direction: ltr; }.digital-topic .topic-number { color: rgba(17,47,64,.42); }.topic-icon { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 11px; color: var(--gold); background: rgba(255,255,255,.13); font-size: 24px; direction: ltr; }.digital-topic .topic-icon { color: var(--blue); background: rgba(15,102,139,.11); }.topic-label { display: block; margin-top: 30px; color: var(--gold); font-size: 10px; font-weight: 800; letter-spacing: .08em; }.digital-topic .topic-label { color: var(--blue); }.topic-card h2 { max-width: 350px; margin: 9px 0 8px; font-size: 25px; line-height: 1.35; letter-spacing: -.04em; }.topic-card p { max-width: 340px; margin: 0; color: rgba(255,255,255,.65); font-size: 12px; line-height: 1.9; }.digital-topic p { color: rgba(17,47,64,.63); }.topic-cta { position: absolute; right: 30px; bottom: 24px; color: var(--gold); font-size: 11px; font-weight: 800; }.digital-topic .topic-cta { color: var(--blue); }.topic-cta b { display: inline-block; margin-right: 8px; font-size: 18px; direction: ltr; }.home-note { margin-top: 26px; color: var(--muted); font-size: 11px; }.home-note span { color: var(--gold); margin-left: 6px; }
+.digital-hero { padding: 52px 0 92px; }.back-home { border: 0; padding: 0; color: var(--blue); background: transparent; font-size: 12px; font-weight: 800; cursor: pointer; }.digital-hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; align-items: center; gap: 90px; margin-top: 55px; }.digital-hero h1 { margin: 20px 0; font-size: clamp(46px, 6vw, 72px); line-height: 1.18; }.digital-hero h1 em { color: var(--blue); font-style: normal; }.digital-hero p { max-width: 500px; color: var(--muted); font-size: 14px; line-height: 2; margin-bottom: 28px; }.digital-quote { min-height: 315px; padding: 34px; display: flex; flex-direction: column; justify-content: center; border-radius: 16px; color: white; background: var(--navy); box-shadow: var(--shadow); position: relative; overflow: hidden; }.digital-quote::after { content: ''; position: absolute; width: 300px; height: 300px; border: 1px solid rgba(225,169,76,.3); border-radius: 50%; left: -120px; bottom: -170px; }.quote-symbol { color: var(--gold); font: 70px/0.7 Georgia, serif; }.digital-quote strong { max-width: 300px; margin: 18px 0 10px; color: var(--gold); font-size: 22px; line-height: 1.6; }.digital-quote p { max-width: 310px; color: rgba(255,255,255,.65); font-size: 12px; line-height: 2; margin: 0 0 24px; }.quote-line { width: 45px; height: 2px; background: var(--gold); }.digital-quote small { color: rgba(255,255,255,.55); font-size: 10px; margin-top: 10px; }.digital-facts { padding-top: 50px; padding-bottom: 110px; }.digital-fact-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }.digital-fact-grid article { min-height: 205px; padding: 22px; border-radius: 11px; background: #e8f0ee; }.digital-fact-grid article:nth-child(2) { background: #f0e5d1; }.digital-fact-grid article:nth-child(3) { color: white; background: var(--blue); }.digital-fact-grid article:nth-child(4) { color: white; background: var(--navy); }.digital-fact-grid article > span { color: var(--gold); font: 700 18px Georgia, serif; direction: ltr; }.digital-fact-grid h3 { font-size: 16px; margin: 25px 0 8px; }.digital-fact-grid p { color: rgba(17,47,64,.62); font-size: 11px; line-height: 1.9; margin: 0; }.digital-fact-grid article:nth-child(3) p, .digital-fact-grid article:nth-child(4) p { color: rgba(255,255,255,.65); }.platform-strip { display: flex; align-items: center; gap: 40px; margin-top: 34px; padding-top: 20px; border-top: 1px solid var(--line); }.platform-strip > div { display: flex; flex-wrap: wrap; gap: 8px; }.platform-strip b { padding: 6px 10px; border: 1px solid var(--line); border-radius: 99px; color: var(--blue); font: 600 10px Georgia, serif; direction: ltr; }.digital-quiz-section { padding-top: 70px; }
+@media (max-width: 900px) { .topic-cards { grid-template-columns: 1fr; }.digital-hero-grid { grid-template-columns: 1fr; gap: 38px; }.digital-fact-grid { grid-template-columns: repeat(2, 1fr); }.platform-strip { align-items: flex-start; flex-direction: column; gap: 15px; } }
+@media (max-width: 620px) { .home-view { min-height: 0; padding: 62px 0 80px; }.home-view h1 { font-size: 49px; }.topic-cards { margin-top: 38px; }.topic-card { min-height: 265px; padding: 23px; }.topic-number { top: 23px; left: 23px; }.topic-cta { right: 23px; }.digital-hero { padding-top: 32px; padding-bottom: 70px; }.digital-hero-grid { margin-top: 38px; }.digital-hero h1 { font-size: 45px; }.digital-quote { min-height: 280px; padding: 26px; }.digital-facts { padding-bottom: 75px; }.digital-fact-grid { grid-template-columns: 1fr; }.digital-fact-grid article { min-height: 160px; }.digital-quiz-section { padding-top: 65px; } }
+
+
+/* Visual polish layer — shared across both learning tracks */
+:root { --ease-out: cubic-bezier(.22, 1, .36, 1); --focus-ring: 0 0 0 4px rgba(20,144,187,.18); }
+html { scroll-padding-top: 92px; }
+::selection { background: var(--gold); color: var(--navy); }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 0; box-shadow: var(--focus-ring); }
+.topic-view, .home-view { animation: view-rise .55s var(--ease-out) both; }
+@keyframes view-rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+.site-header { box-shadow: 0 5px 24px rgba(17,47,64,.035); }
+.main-nav a { position: relative; padding: 5px 0; }
+.main-nav a::after { content: ''; position: absolute; right: 0; bottom: 0; width: 0; height: 2px; border-radius: 99px; background: var(--gold); transition: width .25s var(--ease-out); }
+.main-nav a:hover::after, .main-nav a:focus-visible::after { width: 100%; }
+.button, .topic-card, .batch-button, .option, .insight-card, .digital-fact-grid article { will-change: transform; }
+.topic-card { isolation: isolate; }
+.topic-card::before { content: ''; position: absolute; inset: 0; z-index: -1; opacity: 0; background: linear-gradient(135deg, rgba(255,255,255,.13), transparent 48%); transition: opacity .3s ease; }
+.topic-card:hover::before { opacity: 1; }
+.topic-card h2 { transition: transform .3s var(--ease-out); }
+.topic-card:hover h2 { transform: translateX(-4px); }
+.topic-cta b { transition: transform .25s var(--ease-out); }
+.topic-card:hover .topic-cta b { transform: translateX(-5px); }
+.insight-card, .digital-fact-grid article { transition: transform .28s var(--ease-out), box-shadow .28s ease; }
+.insight-card:hover, .digital-fact-grid article:hover { transform: translateY(-4px); box-shadow: 0 14px 34px rgba(17,47,64,.10); }
+.hero-card, .digital-quote { transition: transform .35s var(--ease-out), box-shadow .35s ease; }
+.hero-card:hover, .digital-quote:hover { transform: translateY(-4px) rotate(-.3deg); box-shadow: 0 27px 70px rgba(13,52,70,.19); }
+.batch-button.active { position: relative; overflow: hidden; }
+.batch-button.active::after { content: ''; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 25%, rgba(255,255,255,.16) 48%, transparent 70%); transform: translateX(-120%); animation: batch-shine 3.2s ease-in-out infinite; }
+@keyframes batch-shine { 0%, 55% { transform: translateX(-120%); } 78%, 100% { transform: translateX(120%); } }
+.progress-bar { position: relative; overflow: hidden; }
+.progress-bar::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, transparent, rgba(255,255,255,.38), transparent); transform: translateX(-100%); animation: progress-shine 2.4s linear infinite; }
+@keyframes progress-shine { to { transform: translateX(100%); } }
+.option { min-height: 58px; }
+.option:focus-visible { border-color: var(--blue-bright); box-shadow: var(--focus-ring); }
+.feedback { animation: feedback-pop .32s var(--ease-out) both; }
+@keyframes feedback-pop { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+.result-ring { animation: result-in .65s var(--ease-out) both; }
+@keyframes result-in { from { opacity: 0; transform: scale(.78) rotate(-12deg); } to { opacity: 1; transform: scale(1) rotate(0); } }
+.back-home { transition: color .2s ease, transform .2s ease; }
+.back-home:hover { color: var(--navy); transform: translateX(4px); }
+.platform-strip b { transition: color .2s ease, border-color .2s ease, background .2s ease; }
+.platform-strip b:hover { color: white; border-color: var(--blue); background: var(--blue); }
+/* الموضوع 03: البذلة الرسمية */
+.uniform-topic { background: linear-gradient(135deg, #173d4e 0%, #236579 58%, #9a7837 145%); }
+.uniform-topic .topic-icon { color: #f1d28b; background: rgba(255,255,255,.12); }
+.uniform-topic .topic-label, .uniform-topic .topic-cta { color: #f1d28b; }
+.uniform-hero { background: linear-gradient(120deg, rgba(19,63,79,.08), rgba(185,145,65,.08)); }
+.uniform-hero .digital-quote { border-color: rgba(168,128,55,.35); }
+.uniform-hero .quote-symbol { color: #a77f37; }
+.uniform-hero .quote-line { background: #a77f37; }
+#uniform-view .digital-fact-grid article span { color: #a77f37; }
+#uniform-view .platform-strip b { border-color: rgba(167,127,55,.32); }
+#uniform-view .progress-bar { background: linear-gradient(90deg, #a77f37, #174d67); }
+.inflation-topic { background: linear-gradient(135deg, #6b3f34 0%, #9a5d3b 58%, #d6a34f 145%); }
+.inflation-topic .topic-icon { color: #ffe0a0; background: rgba(255,255,255,.13); }
+.inflation-topic .topic-label, .inflation-topic .topic-cta { color: #ffe0a0; }
+.inflation-hero { background: linear-gradient(120deg, rgba(130,75,48,.08), rgba(214,163,79,.1)); }
+.inflation-hero .digital-quote { border-color: rgba(180,108,58,.38); }
+.inflation-hero .quote-symbol, #inflation-view .digital-fact-grid article span { color: #a85f3e; }
+.inflation-hero .quote-line { background: #a85f3e; }
+#inflation-view .platform-strip b { border-color: rgba(168,95,62,.32); }
+#inflation-view .progress-bar { background: linear-gradient(90deg, #a85f3e, #d5a14c); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; } }
+</style>
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+          <a class="brand" href="#home" data-view-link="home" aria-label="العودة إلى الصفحة الرئيسية">
+          <span class="brand-mark"><span></span><span></span><span></span></span>
+          <span class="brand-copy"><strong>مركز المراجعة</strong><small>ملفات تفاعلية</small></span>
+        </a>
+        <nav class="main-nav" aria-label="التنقل الرئيسي">
+          <a href="#home" data-view-link="home">الموضوعات</a>
+          <a href="#customs" data-view-link="customs">الجمارك 2025</a>
+          <a href="#digital" data-view-link="digital">الانتقال الرقمي</a>
+          <a href="#uniform" data-view-link="uniform">البذلة الرسمية</a>
+          <a href="#inflation" data-view-link="inflation">التضخم بالمغرب</a>
+          <a href="#region" data-view-link="region">الجهوية المتقدمة</a>
+          <a href="#migr" data-view-link="migr">الهجرة</a>
+          <a class="nav-quiz" href="#quiz" data-view-link="customs">اختبر نفسك <span>→</span></a>
+        </nav>
+        <button class="menu-toggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="home-view" class="home-view container">
+        <div class="home-kicker"><span class="eyebrow-dot"></span> مركز المراجعة التفاعلي · ملفات مختارة</div>
+        <h1>اختر موضوعك،<br /><em>وابدأ المراجعة.</em></h1>
+        <p class="home-lead">مساران معرفيان مبنيان على الملفات المرفقة، مع ملخصات مركزة وبنوك أسئلة واسعة وتصحيح فوري.</p>
+        <div class="topic-cards">
+          <button class="topic-card customs-topic" type="button" data-topic="customs">
+            <span class="topic-number">01</span><span class="topic-icon">⚓</span><span class="topic-label">ملف 2025</span>
+            <h2>الجمارك المغربية</h2><p>الدور، الهيكلة، المهام والتحديات الاستراتيجية.</p><span class="topic-cta">دخول إلى الأسئلة <b>←</b></span>
+          </button>
+          <button class="topic-card digital-topic" type="button" data-topic="digital">
+            <span class="topic-number">02</span><span class="topic-icon">⌁</span><span class="topic-label">الموضوع 02</span>
+            <h2>الانتقال الرقمي بالجماعات الترابية</h2><p>الرقمنة، القوانين، المنصات الوطنية، التحديات وآفاق الإدارة الذكية.</p><span class="topic-cta">دخول إلى الأسئلة <b>←</b></span>
+          </button>
+          <button class="topic-card uniform-topic" type="button" data-topic="uniform">
+            <span class="topic-number">03</span><span class="topic-icon">✦</span><span class="topic-label">مرسوم 2022</span>
+            <h2>البذلة الرسمية لموظفي الجمارك</h2><p>الأصناف، الشارات، المكونات، شروط الارتداء واللوازم المميزة لموظفي إدارة الجمارك.</p><span class="topic-cta">دخول إلى الأسئلة <b>←</b></span>
+          </button>
+          <button class="topic-card inflation-topic" type="button" data-topic="inflation">
+            <span class="topic-number">04</span><span class="topic-icon">↗</span><span class="topic-label">ملف اقتصادي</span>
+            <h2>التضخم بالمغرب</h2><p>مفهوم التضخم، أسبابه وآثاره، والتدابير الاقتصادية والاجتماعية لمواجهته.</p><span class="topic-cta">دخول إلى الأسئلة <b>←</b></span>
+          </button>
+        <button class="topic-card digital-topic" type="button" data-topic="region">
+            <span class="topic-number">05</span><span class="topic-icon">◈</span><span class="topic-label">دراسة قانونية</span>
+            <h2>الجهوية المتقدمة بالمغرب</h2><p>الدستور، القوانين التنظيمية، المالية الترابية، التحديات والآفاق.</p><span class="topic-cta">دخول إلى الأسئلة <b>←</b></span>
+          </button>
+        <button class="topic-card digital-topic" type="button" data-topic="migr">
+            <span class="topic-number">06</span><span class="topic-icon">⇄</span><span class="topic-label">ملف اجتماعي</span>
+            <h2>الهجرة القانونية وغير القانونية</h2><p>دوافع هجرة المغاربة والتحديات التي يواجهونها.</p><span class="topic-cta">دخول إلى الأسئلة <b>←</b></span>
+          </button>
+        </div>
+        <div class="home-note"><span>◈</span> اختر بطاقة للانتقال إلى صفحة الموضوع والاختبار الخاص به.</div>
+      </section>
+      <div id="customs-view" class="topic-view" hidden>
+      <section class="hero container" aria-labelledby="hero-title">
+        <div class="hero-orbit orbit-one"></div>
+        <div class="hero-orbit orbit-two"></div>
+        <div class="hero-content">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> تحضير لمباراة توظيف مفتشي الجمارك · الدرجة الثانية</div>
+          <h1 id="hero-title">الجمارك المغربية<br /><em>بين المهام التقليدية</em><br />والتحديات الجديدة.</h1>
+          <p class="hero-lead">خريطة معرفية مختصرة تساعدك على فهم الإدارة الجمركية المغربية ومراجعة أهم المعطيات الواردة في ملف سنة 2025.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#quiz">ابدأ الاختبار <span>←</span></a>
+            <a class="text-link" href="#overview">استكشف الدليل <span>↓</span></a>
+          </div>
+        </div>
+        <div class="hero-card" aria-label="الشعار السنوي للجمارك المغربية 2025">
+          <div class="card-topline"><span>01</span><span>الشعار السنوي · 2025</span></div>
+          <div class="seal"><span>2025</span><small>WCO</small></div>
+          <div class="quote-mark">“</div>
+          <blockquote>الجمارك تفي بالتزاماتها<br /><strong>بالكفاءة والأمن والازدهار</strong></blockquote>
+          <div class="card-rule"></div>
+          <p>دور حيوي في تأمين سلسلة الإمداد الدولية، وتسهيل التجارة، وتعزيز النمو الاقتصادي المستدام.</p>
+          <div class="card-footer"><span>منظمة الجمارك العالمية</span><span class="arrow-circle">↗</span></div>
+        </div>
+      </section>
+
+      <section class="stats-strip" id="overview" aria-label="أهم الأرقام">
+        <div class="container stats-grid">
+          <div class="section-kicker">في لمحة</div>
+          <div class="stat"><strong>38</strong><span>ميناءً ومحطة بحرية</span></div>
+          <div class="stat"><strong>18</strong><span>مطاراً دولياً</span></div>
+          <div class="stat"><strong>75</strong><span>مخزن تعشير</span></div>
+          <div class="stat"><strong>40%</strong><span>من مداخيل الدولة</span></div>
+        </div>
+      </section>
+
+      <section class="section container intro-section">
+        <div class="section-heading">
+          <div><span class="overline">01 / المشهد العام</span><h2>إدارة واحدة،<br /><span>أدوار متعددة.</span></h2></div>
+          <p>تعمل إدارة الجمارك والضرائب غير المباشرة عند تقاطع الأمن والاقتصاد وحماية المجتمع. اقرأ الخلاصة، ثم اختبر مدى استيعابك في نهاية الصفحة.</p>
+        </div>
+        <div class="insight-grid">
+          <article class="insight-card dark-card">
+            <div class="icon-badge">↗</div><span class="card-index">01</span>
+            <h3>تيسير التجارة</h3><p>دعم المبادلات التجارية، تسهيل الصادرات والواردات، ومكافحة الغش التجاري.</p><a href="#missions">تفاصيل المهمة <span>←</span></a>
+          </article>
+          <article class="insight-card light-card">
+            <div class="icon-badge icon-gold">◌</div><span class="card-index">02</span>
+            <h3>حماية المواطن</h3><p>مراقبة المعايير الصحية والتقنية ومكافحة المخدرات والمنتجات الخطيرة والمقلدة.</p><a href="#missions">تفاصيل المهمة <span>←</span></a>
+          </article>
+          <article class="insight-card accent-card">
+            <div class="icon-badge">⌁</div><span class="card-index">03</span>
+            <h3>أمن الحدود</h3><p>مراقبة الحدود، مكافحة التهريب، محاربة غسل الأموال، وحماية التراث الوطني والبيئة.</p><a href="#missions">تفاصيل المهمة <span>←</span></a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section timeline-section" id="history">
+        <div class="container">
+          <div class="section-heading compact">
+            <div><span class="overline">02 / ذاكرة الإدارة</span><h2>أربع محطات<br /><span>ترسم المسار.</span></h2></div>
+            <p>من مصلحة صغيرة إلى إدارة تضطلع بأدوار استراتيجية واسعة على الحدود الجوية والبرية والبحرية.</p>
+          </div>
+          <div class="timeline" aria-label="الخط الزمني لتاريخ الجمارك المغربية">
+            <div class="timeline-line"></div>
+            <article class="timeline-item"><span class="year">1918</span><span class="timeline-dot"></span><div><h3>إنشاء مصلحة الجمارك</h3><p>البداية المؤسسية للعمل الجمركي بالمغرب.</p></div></article>
+            <article class="timeline-item"><span class="year">1957</span><span class="timeline-dot"></span><div><h3>تغيير التسمية</h3><p>أصبحت تعرف باسم «الإدارة العامة للجمارك».</p></div></article>
+            <article class="timeline-item"><span class="year">1968</span><span class="timeline-dot"></span><div><h3>انضمام إلى المنظمة العالمية</h3><p>المغرب يلتحق بمنظمة الجمارك العالمية.</p></div></article>
+            <article class="timeline-item"><span class="year">1977</span><span class="timeline-dot"></span><div><h3>الظهير الشريف 1.77.339</h3><p>إحداث «إدارة الجمارك والضرائب غير المباشرة».</p></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container structure-section" id="structure">
+        <div class="section-heading">
+          <div><span class="overline">03 / كيف تنتظم؟</span><h2>هيكلة تصل<br /><span>كل الحدود.</span></h2></div>
+          <p>يتوزع الحضور الجمركي عبر شبكة ترابية واسعة، تدعمها مديريات مركزية وجهوية ومينائية.</p>
+        </div>
+        <div class="structure-layout">
+          <div class="map-panel">
+            <div class="map-grid"></div><div class="map-swoosh swoosh-one"></div><div class="map-swoosh swoosh-two"></div>
+            <div class="map-label label-north">طنجة المتوسط <small>أكبر ميناء وطني</small></div>
+            <div class="map-label label-east">وجدة / مغنية<small>جوج بغال · مغلق حالياً</small></div>
+            <div class="map-label label-south">الكركرات</div>
+            <div class="map-pin pin-north">●</div><div class="map-pin pin-east">●</div><div class="map-pin pin-south">●</div>
+            <div class="map-caption"><span>الحدود</span><strong>جوية · برية · بحرية</strong></div>
+          </div>
+          <div class="structure-list">
+            <div class="structure-row"><span class="row-number">01</span><div><strong>المدير العام الحالي</strong><p>عبد اللطيف العمراني<br /><small>منذ 7 نونبر 2022</small></p></div></div>
+            <div class="structure-row"><span class="row-number">02</span><div><strong>المستوى الوطني</strong><p>4 مديريات مركزية + قسم التفتيش</p></div></div>
+            <div class="structure-row"><span class="row-number">03</span><div><strong>المستوى الجهوي</strong><p>9 مديريات جهوية</p></div></div>
+            <div class="structure-row"><span class="row-number">04</span><div><strong>المستوى المينائي</strong><p>مديريتان مينائيتان<br /><small>طنجة المتوسط · الدار البيضاء</small></p></div></div>
+            <div class="brigade-note"><span class="note-icon">✦</span><p><strong>الفرق الجمركية والفرقة الوطنية</strong><br />مراقبة الحدود والطرق، ومكافحة التهريب والجرائم المنظمة. أُحدثت الفرقة الوطنية سنة 2018 لمحاربة التهريب الكبير.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section missions-section" id="missions">
+        <div class="container">
+          <div class="section-heading compact light-heading">
+            <div><span class="overline">04 / نطاق التأثير</span><h2>ستة أدوار،<br /><span>هدف واحد.</span></h2></div>
+            <p>المهمة الجمركية لا تتوقف عند تحصيل المداخيل؛ إنها منظومة متكاملة لحماية الاقتصاد والمجتمع.</p>
+          </div>
+          <div class="mission-grid">
+            <article class="mission-item"><span>01</span><h3>جبائية</h3><p>تمثل مداخيل الجمارك 40% من ميزانية الدولة.</p></article>
+            <article class="mission-item"><span>02</span><h3>اقتصادية</h3><p>تدعم المقاولات، تسهّل المبادلات، وتحارب الغش.</p></article>
+            <article class="mission-item"><span>03</span><h3>حماية المواطنين</h3><p>تراقب المعايير الصحية والتقنية وتكافح المخاطر.</p></article>
+            <article class="mission-item"><span>04</span><h3>بيئية</h3><p>تراقب النفايات السامة والمواد الضارة والأنواع المهددة.</p></article>
+            <article class="mission-item"><span>05</span><h3>تراث وطني</h3><p>تحارب الاتجار غير المشروع بالممتلكات الثقافية.</p></article>
+            <article class="mission-item"><span>06</span><h3>أمنية</h3><p>تكافح غسل الأموال والتقليد والتهديدات العابرة للحدود.</p></article>
+          </div>
+          <div class="inspector-banner"><div><span class="overline">مهنة على الميدان</span><h3>ماذا يفعل مفتش الجمارك؟</h3></div><div class="inspector-pills"><span>المراقبة والتفتيش</span><span>إعداد الملفات والتقارير</span><span>التحقيق في الغش الجمركي</span><span>فحص الأشخاص والبضائع</span></div></div>
+        </div>
+      </section>
+
+      <section class="section quiz-section container" id="quiz">
+        <div class="quiz-header">
+          <div><span class="overline">05 / مساحة التحقق</span><h2>هل أنت مستعد<br /><span>للاختبار؟</span></h2></div>
+          <p>300 سؤالاً قصيراً من محتوى الدليل، مقسمة إلى 6 دفعات. اختر دفعة من 50 سؤالاً، وستعرف النتيجة فوراً.</p>
+        </div>
+        <div class="quiz-shell">
+          <div class="batch-heading"><div><span class="batch-label">بنك الأسئلة</span><strong id="batch-summary">الدفعة 1 · 50 سؤالاً</strong></div><span class="batch-total">300 سؤال · 6 دفعات</span></div>
+          <div class="batch-select" id="batch-select" aria-label="اختيار دفعة الأسئلة">
+            <button class="batch-button active" type="button" data-batch="0"><span>01</span>الدفعة الأولى</button>
+            <button class="batch-button" type="button" data-batch="1"><span>02</span>الدفعة الثانية</button>
+            <button class="batch-button" type="button" data-batch="2"><span>03</span>الدفعة الثالثة</button>
+            <button class="batch-button" type="button" data-batch="3"><span>04</span>الدفعة الرابعة</button>
+            <button class="batch-button" type="button" data-batch="4"><span>05</span>الدفعة الخامسة</button>
+            <button class="batch-button" type="button" data-batch="5"><span>06</span>الدفعة السادسة</button>
+          </div>
+          <div class="quiz-meta"><span id="question-count">السؤال 01 <b>/ 50</b></span><span id="score-label">النقاط: 0</span></div>
+          <div class="progress-track"><div class="progress-bar" id="progress-bar"></div></div>
+          <div id="quiz-content" class="quiz-content"></div>
+          <div class="quiz-actions"><button id="next-btn" class="button button-primary" type="button" disabled>السؤال التالي <span>←</span></button><button id="restart-btn" class="button button-ghost" type="button" hidden>إعادة الاختبار <span>↻</span></button></div>
+          <div id="quiz-result" class="quiz-result" hidden></div>
+        </div>
+        <p class="source-note">المصدر: ملخص تعليمي مبني على الملف المرفق «الجمارك المغربية سنة 2025: بين المهام التقليدية والتحديات الجديدة».</p>
+      </section>
+      </div>
+
+      <div id="digital-view" class="topic-view" hidden>
+        <section class="digital-hero container">
+          <button class="back-home" type="button" data-topic="home">← العودة إلى الموضوعات</button>
+          <div class="digital-hero-grid">
+            <div><span class="eyebrow"><span class="eyebrow-dot"></span> تحضير لمباراة التوظيف · الموضوع 02</span><h1>الانتقال الرقمي<br /><em>بالجماعات الترابية.</em></h1><p>من رقمنة الوثائق إلى الإدارة الذكية: خريطة مراجعة شاملة لأهم المفاهيم والقوانين والمنصات والتحديات الواردة في الملف.</p><a class="button button-primary" href="#digital-quiz">ابدأ بنك الأسئلة <span>←</span></a></div>
+            <div class="digital-quote"><span class="quote-symbol">“</span><strong>الرقمنة ليست مجرد أدوات تكنولوجية.</strong><p>إنها إصلاح عميق للتعليم والتكوين وإنتاج كفاءات ملائمة لمتطلبات العصر الرقمي.</p><span class="quote-line"></span><small>خلاصة الملف</small></div>
+          </div>
+        </section>
+        <section class="digital-facts container">
+          <div class="section-heading compact"><div><span class="overline">01 / خريطة الموضوع</span><h2>من الوثيقة<br /><span>إلى الخدمة.</span></h2></div><p>تسعى الرقمنة إلى جعل الإدارة العمومية أكثر نجاعة وشفافية وسهولة في الولوج، مع تعزيز الثقة بين المواطن والإدارة.</p></div>
+          <div class="digital-fact-grid"><article><span>01</span><h3>ما هي الرقمنة؟</h3><p>تحويل الوثائق والمعاملات إلى صيغ رقمية قابلة للمعالجة عبر أنظمة الحواسيب.</p></article><article><span>02</span><h3>مرجعية قانونية</h3><p>القانونان 54.19 و55.19 يؤطران المرفق العمومي وتبسيط المساطر والإجراءات.</p></article><article><span>03</span><h3>منصات وطنية</h3><p>Rokhas.ma وChikaya.ma وWatiqa.ma وAlhalamadan ia.ma وMajaliss وGID وGIR وIndimaj.</p></article><article><span>04</span><h3>تحديات قائمة</h3><p>بنيات تحتية غير كافية، تجهيزات محدودة، برمجيات متقادمة، إنترنت غير موثوق وتنسيق مؤسساتي ضعيف.</p></article></div>
+          <div class="platform-strip"><span class="overline">منظومة المنصات</span><div><b>Rokhas.ma</b><b>Chikaya.ma</b><b>Watiqa.ma</b><b>Majaliss</b><b>GID</b><b>GIR</b><b>Indimaj</b></div></div>
+        </section>
+        <section class="section digital-quiz-section container" id="digital-quiz">
+          <div class="quiz-header"><div><span class="overline">02 / مساحة التحقق</span><h2>اختبر فهمك<br /><span>للانتقال الرقمي.</span></h2></div><p>350 سؤالاً مستخرجاً من محاور الملف، مقسمة إلى 7 دفعات من 50 سؤالاً.</p></div>
+          <div class="quiz-shell">
+            <div class="batch-heading"><div><span class="batch-label">بنك أسئلة الانتقال الرقمي</span><strong id="digital-batch-summary">الدفعة 1 · 50 سؤالاً</strong></div><span class="batch-total">350 سؤال · 7 دفعات</span></div>
+            <div class="batch-select" id="digital-batch-select" aria-label="اختيار دفعة أسئلة الانتقال الرقمي">
+              <button class="batch-button active" type="button" data-batch="0"><span>01</span>الدفعة الأولى</button><button class="batch-button" type="button" data-batch="1"><span>02</span>الدفعة الثانية</button><button class="batch-button" type="button" data-batch="2"><span>03</span>الدفعة الثالثة</button><button class="batch-button" type="button" data-batch="3"><span>04</span>الدفعة الرابعة</button><button class="batch-button" type="button" data-batch="4"><span>05</span>الدفعة الخامسة</button><button class="batch-button" type="button" data-batch="5"><span>06</span>الدفعة السادسة</button><button class="batch-button" type="button" data-batch="6"><span>07</span>الدفعة السابعة</button>
+            </div>
+            <div class="quiz-meta"><span id="digital-question-count">السؤال 01 <b>/ 50</b></span><span id="digital-score-label">النقاط: 0</span></div><div class="progress-track"><div class="progress-bar" id="digital-progress-bar"></div></div><div id="digital-quiz-content" class="quiz-content"></div><div class="quiz-actions"><button id="digital-next-btn" class="button button-primary" type="button" disabled>السؤال التالي <span>←</span></button><button id="digital-restart-btn" class="button button-ghost" type="button" hidden>إعادة الدفعة <span>↻</span></button></div><div id="digital-quiz-result" class="quiz-result" hidden></div>
+          </div>
+          <p class="source-note">المصدر: ملخص تعليمي مبني على الملف المرفق «الانتقال الرقمي بالجماعات الترابية».</p>
+        </section>
+      </div>
+
+      <div id="region-view" class="topic-view" hidden>
+        <section class="digital-hero container">
+          <button class="back-home" type="button" data-topic="home">← العودة إلى الموضوعات</button>
+          <div class="digital-hero-grid">
+            <div><span class="eyebrow"><span class="eyebrow-dot"></span> تحضير لمباراة التوظيف · الموضوع 05</span><h1>الجهوية المتقدمة<br /><em>بالمغرب.</em></h1><p>تقييم المرحلة ورهان المستقبل: الدستور والقوانين التنظيمية، المالية الترابية، التحديات والآفاق، كما وردت في دراسة الباحث باحماد إسماعيل.</p><a class="button button-primary" href="#region-quiz">ابدأ بنك الأسئلة <span>←</span></a></div>
+            <div class="digital-quote"><span class="quote-symbol">“</span><strong>الجهوية رهان على التنمية الشاملة.</strong><p>وتحديث للبنية المؤسساتية للدولة دون المساس بسيادتها.</p><span class="quote-line"></span><small>خلاصة الدراسة</small></div>
+          </div>
+        </section>
+        <section class="digital-facts container">
+          <div class="section-heading compact"><div><span class="overline">01 / خريطة الموضوع</span><h2>من الدستور<br /><span>إلى الجهة.</span></h2></div><p>الجهوية المتقدمة نموذج متطور للحكم الترابي يعزز اللامركزية ويمكّن الجماعات الترابية من المشاركة في صنع القرار وتدبير شؤونها.</p></div>
+          <div class="digital-fact-grid"><article><span>01</span><h3>المرجعية الدستورية</h3><p>الفصل الأول من دستور 2011 والباب التاسع (الفصول 135 إلى 164) المخصص للجهات والجماعات الترابية الأخرى.</p></article><article><span>02</span><h3>القوانين التنظيمية 2015</h3><p>111.14 للجهات، 112.14 للعمالات والأقاليم، 113.14 للجماعات، مع 12 جهة.</p></article><article><span>03</span><h3>المالية الترابية</h3><p>موارد ذاتية ومرصودة ومنقولة وقروض، وصندوقا التأهيل الاجتماعي والتضامن بين الجهات (الفصل 142).</p></article><article><span>04</span><h3>التحديات والآفاق</h3><p>تفاوت الموارد، تداخل الاختصاصات، الصراع السياسي، أزمة التمثيلية؛ والرقمنة والتقييم وتأهيل الموارد البشرية.</p></article></div>
+          <div class="platform-strip"><span class="overline">كلمات مفتاحية</span><div><b>التدبير الحر</b><b>111.14</b><b>الفصل 142</b><b>الفصل 145</b><b>7175D</b><b>12 جهة</b></div></div>
+        </section>
+        <section class="section digital-quiz-section container" id="region-quiz">
+          <div class="quiz-header"><div><span class="overline">02 / مساحة التحقق</span><h2>اختبر فهمك<br /><span>للجهوية المتقدمة.</span></h2></div><p>710 سؤالاً مستخرجاً من 71 محوراً، مقسمة إلى 15 دفعة من 50 سؤالاً.</p></div>
+          <div class="quiz-shell">
+            <div class="batch-heading"><div><span class="batch-label">بنك أسئلة الجهوية المتقدمة</span><strong id="region-batch-summary">الدفعة 1 · 50 سؤالاً</strong></div><span class="batch-total">710 سؤال · 15 دفعة</span></div>
+            <div class="batch-select" id="region-batch-select" aria-label="اختيار دفعة أسئلة الانتقال الرقمي"><button class="batch-button active" type="button" data-batch="0"><span>01</span>الدفعة الأولى</button><button class="batch-button" type="button" data-batch="1"><span>02</span>الدفعة الثانية</button><button class="batch-button" type="button" data-batch="2"><span>03</span>الدفعة الثالثة</button><button class="batch-button" type="button" data-batch="3"><span>04</span>الدفعة الرابعة</button><button class="batch-button" type="button" data-batch="4"><span>05</span>الدفعة الخامسة</button><button class="batch-button" type="button" data-batch="5"><span>06</span>الدفعة السادسة</button><button class="batch-button" type="button" data-batch="6"><span>07</span>الدفعة السابعة</button><button class="batch-button" type="button" data-batch="7"><span>08</span>الدفعة الثامنة</button><button class="batch-button" type="button" data-batch="8"><span>09</span>الدفعة التاسعة</button><button class="batch-button" type="button" data-batch="9"><span>10</span>الدفعة العاشرة</button><button class="batch-button" type="button" data-batch="10"><span>11</span>الدفعة الحادية عشرة</button><button class="batch-button" type="button" data-batch="11"><span>12</span>الدفعة الثانية عشرة</button><button class="batch-button" type="button" data-batch="12"><span>13</span>الدفعة الثالثة عشرة</button><button class="batch-button" type="button" data-batch="13"><span>14</span>الدفعة الرابعة عشرة</button><button class="batch-button" type="button" data-batch="14"><span>15</span>الدفعة الخامسة عشرة</button></div>
+            <div class="quiz-meta"><span id="region-question-count">السؤال 01 <b>/ 50</b></span><span id="region-score-label">النقاط: 0</span></div><div class="progress-track"><div class="progress-bar" id="region-progress-bar"></div></div><div id="region-quiz-content" class="quiz-content"></div><div class="quiz-actions"><button id="region-next-btn" class="button button-primary" type="button" disabled>السؤال التالي <span>←</span></button><button id="region-restart-btn" class="button button-ghost" type="button" hidden>إعادة الدفعة <span>↻</span></button></div><div id="region-quiz-result" class="quiz-result" hidden></div>
+          </div>
+          <p class="source-note">المصدر: دراسة «الجهوية المتقدمة بالمغرب: تقييم المرحلة ورهان المستقبل» — باحماد إسماعيل.</p>
+        </section>
+      </div>
+
+      <div id="migr-view" class="topic-view" hidden>
+        <section class="digital-hero container">
+          <button class="back-home" type="button" data-topic="home">← العودة إلى الموضوعات</button>
+          <div class="digital-hero-grid">
+            <div><span class="eyebrow"><span class="eyebrow-dot"></span> تحضير لمباراة التوظيف · الموضوع 06</span><h1>الهجرة القانونية<br /><em>وغير القانونية بالمغرب.</em></h1><p>الدوافع الحقيقية وراء هجرة المغاربة والتحديات التي يواجهونها في سعيهم لتحسين ظروف عيشهم.</p><a class="button button-primary" href="#migr-quiz">ابدأ بنك الأسئلة <span>←</span></a></div>
+            <div class="digital-quote"><span class="quote-symbol">“</span><strong>الهجرة خيار محفوف بالتحديات والمخاطر.</strong><p>لكن السعي لتحسين الظروف المعيشية يدفع كثيرين إلى اتخاذ القرار.</p><span class="quote-line"></span><small>خلاصة الدراسة</small></div>
+          </div>
+        </section>
+        <section class="digital-facts container">
+          <div class="section-heading compact"><div><span class="overline">01 / خريطة الموضوع</span><h2>من الدافع<br /><span>إلى التحدي.</span></h2></div><p>الهجرة ظاهرة اجتماعية قديمة، وللمغرب فيها تاريخ طويل بدأ نحو أوروبا ثم باقي أقطار العالم.</p></div>
+          <div class="digital-fact-grid"><article><span>01</span><h3>دوافع قانونية</h3><p>فرص عمل أفضل، تعليم عال في برامج متقدمة، ورعاية صحية متطورة.</p></article><article><span>02</span><h3>دوافع غير قانونية</h3><p>ظروف اقتصادية واجتماعية قاسية، بطالة، وغياب فرص عمل مناسبة.</p></article><article><span>03</span><h3>تحديات القانونيين</h3><p>الاندماج، التمييز العنصري، تكاليف الإقامة، تعقيد المساطر وبعد الأسرة.</p></article><article><span>04</span><h3>تحديات غير الشرعيين</h3><p>الاعتقال والترحيل، الخوف، وعمل غير مستقر بأجور متدنية.</p></article></div>
+          <div class="platform-strip"><span class="overline">كلمات مفتاحية</span><div><b>محوران</b><b>الفقر والتهميش</b><b>الاندماج</b><b>الترحيل</b></div></div>
+        </section>
+        <section class="section digital-quiz-section container" id="migr-quiz">
+          <div class="quiz-header"><div><span class="overline">02 / مساحة التحقق</span><h2>اختبر فهمك<br /><span>للهجرة بالمغرب.</span></h2></div><p>320 سؤالاً مستخرجاً من 32 محوراً، مقسمة إلى 7 دفعات من 50 سؤالاً.</p></div>
+          <div class="quiz-shell">
+            <div class="batch-heading"><div><span class="batch-label">بنك أسئلة الهجرة بالمغرب</span><strong id="migr-batch-summary">الدفعة 1 · 50 سؤالاً</strong></div><span class="batch-total">320 سؤال · 7 دفعات</span></div>
+            <div class="batch-select" id="migr-batch-select" aria-label="اختيار دفعة أسئلة الانتقال الرقمي"><button class="batch-button active" type="button" data-batch="0"><span>01</span>الدفعة الأولى</button><button class="batch-button" type="button" data-batch="1"><span>02</span>الدفعة الثانية</button><button class="batch-button" type="button" data-batch="2"><span>03</span>الدفعة الثالثة</button><button class="batch-button" type="button" data-batch="3"><span>04</span>الدفعة الرابعة</button><button class="batch-button" type="button" data-batch="4"><span>05</span>الدفعة الخامسة</button><button class="batch-button" type="button" data-batch="5"><span>06</span>الدفعة السادسة</button><button class="batch-button" type="button" data-batch="6"><span>07</span>الدفعة السابعة</button></div>
+            <div class="quiz-meta"><span id="migr-question-count">السؤال 01 <b>/ 50</b></span><span id="migr-score-label">النقاط: 0</span></div><div class="progress-track"><div class="progress-bar" id="migr-progress-bar"></div></div><div id="migr-quiz-content" class="quiz-content"></div><div class="quiz-actions"><button id="migr-next-btn" class="button button-primary" type="button" disabled>السؤال التالي <span>←</span></button><button id="migr-restart-btn" class="button button-ghost" type="button" hidden>إعادة الدفعة <span>↻</span></button></div><div id="migr-quiz-result" class="quiz-result" hidden></div>
+          </div>
+          <p class="source-note">المصدر: «الهجرة القانونية وغير القانونية في المغرب».</p>
+        </section>
+      </div>
+
+      <div id="uniform-view" class="topic-view" hidden>
+        <section class="digital-hero container uniform-hero">
+          <button class="back-home" type="button" data-topic="home">← العودة إلى الموضوعات</button>
+          <div class="digital-hero-grid">
+            <div><span class="eyebrow"><span class="eyebrow-dot"></span> مرسوم رقم 2.21.439 · الموضوع 03</span><h1>البذلة الرسمية<br /><em>لموظفي الجمارك.</em></h1><p>دليل تفاعلي شامل لأصناف البذل النظامية والميدانية والاستعراضية، ومكوناتها وشاراتها وشروط ارتدائها.</p><a class="button button-primary" href="#uniform-quiz">ابدأ بنك الأسئلة <span>←</span></a></div>
+            <div class="digital-quote"><span class="quote-symbol">✦</span><strong>هوية مهنية وانضباط ميداني.</strong><p>مرسوم يحدد البذلة والشارات والخصائص ولوازم التجهيز المقررة لموظفي إدارة الجمارك والضرائب غير المباشرة.</p><span class="quote-line"></span><small>حرر بالرباط في 4 مارس 2022</small></div>
+          </div>
+        </section>
+        <section class="digital-facts container">
+          <div class="section-heading compact"><div><span class="overline">01 / خريطة المرسوم</span><h2>من النص القانوني<br /><span>إلى المراجعة.</span></h2></div><p>يشمل المرسوم 31 مادة تقريباً، ويؤطر الأصناف الثلاثة للبذلة، عناصرها التفصيلية، الشارات، اللوازم، الاسترجاع والإتلاف.</p></div>
+          <div class="digital-fact-grid"><article><span>01</span><h3>ثلاثة أصناف</h3><p>بذلة نظامية، بذلة ميدانية، وبذلة استعراض، لكل منها شروط استعمال ومكونات خاصة.</p></article><article><span>02</span><h3>شارات مميزة</h3><p>شارات القبعة والطوق والفرقة والرتب، بألوان وأحجام ومواضع يحددها المرسوم.</p></article><article><span>03</span><h3>انضباط الارتداء</h3><p>النظافة والانسجام وعدم مزج مكونات الأصناف أو الملابس المدنية من القواعد الأساسية.</p></article><article><span>04</span><h3>تجهيز وسلامة</h3><p>لوازم خاصة بالمهام، والصحة والسلامة، والفرق الدراجية والبحرية وعمليات الميدان.</p></article></div>
+          <div class="platform-strip"><span class="overline">محاور البنك</span><div><b>المرسوم والمرجعية</b><b>المكونات</b><b>الشارات</b><b>الارتداء</b><b>الميدان</b><b>المقتضيات الختامية</b></div></div>
+        </section>
+        <section class="section digital-quiz-section container" id="uniform-quiz">
+          <div class="quiz-header"><div><span class="overline">02 / مساحة التحقق</span><h2>اختبر معرفتك<br /><span>بالبذلة الرسمية.</span></h2></div><p>500 سؤالاً مستخرجاً من مواد المرسوم وتفاصيله، مقسمة إلى 10 دفعات من 50 سؤالاً.</p></div>
+          <div class="quiz-shell">
+            <div class="batch-heading"><div><span class="batch-label">بنك أسئلة البذلة الرسمية</span><strong id="uniform-batch-summary">الدفعة 1 · 50 سؤالاً</strong></div><span class="batch-total">500 سؤال · 10 دفعات</span></div>
+            <div class="batch-select" id="uniform-batch-select" aria-label="اختيار دفعة أسئلة البذلة الرسمية"></div>
+            <div class="quiz-meta"><span id="uniform-question-count">السؤال 01 <b>/ 50</b></span><span id="uniform-score-label">النقاط: 0</span></div><div class="progress-track"><div class="progress-bar" id="uniform-progress-bar"></div></div><div id="uniform-quiz-content" class="quiz-content"></div><div class="quiz-actions"><button id="uniform-next-btn" class="button button-primary" type="button" disabled>السؤال التالي <span>←</span></button><button id="uniform-restart-btn" class="button button-ghost" type="button" hidden>إعادة الدفعة <span>↻</span></button></div><div id="uniform-quiz-result" class="quiz-result" hidden></div>
+          </div>
+          <p class="source-note">المصدر: المرسوم رقم 2.21.439 المتعلق بسن نظام البذلة والشارات والخصائص ولوازم التجهيز المقررة لموظفي إدارة الجمارك والضرائب غير المباشرة.</p>
+        </section>
+      </div>
+
+      <div id="inflation-view" class="topic-view" hidden>
+        <section class="digital-hero container inflation-hero">
+          <button class="back-home" type="button" data-topic="home">← العودة إلى الموضوعات</button>
+          <div class="digital-hero-grid">
+            <div><span class="eyebrow"><span class="eyebrow-dot"></span> ملف اقتصادي · الموضوع 04</span><h1>التضخم بالمغرب<br /><em>بين الأسعار والقدرة الشرائية.</em></h1><p>خريطة مراجعة مركزة لمفهوم التضخم، أسبابه وآثاره، والتدابير الاقتصادية والاجتماعية التي اعتمدتها الحكومة لمواجهته.</p><a class="button button-primary" href="#inflation-quiz">ابدأ بنك الأسئلة <span>←</span></a></div>
+            <div class="digital-quote"><span class="quote-symbol">↗</span><strong>استقرار اقتصادي وحماية اجتماعية.</strong><p>مواجهة التضخم تتطلب سياسة نقدية ناجعة، تحسين الإنتاجية، وتعزيز السياسات الاجتماعية لحماية الفئات الأكثر هشاشة.</p><span class="quote-line"></span><small>خلاصة الملف المرفق</small></div>
+          </div>
+        </section>
+        <section class="digital-facts container">
+          <div class="section-heading compact"><div><span class="overline">01 / خريطة الموضوع</span><h2>من الظاهرة<br /><span>إلى التدبير.</span></h2></div><p>يعرض الملف مفهوم التضخم وآثاره على الأسعار والقدرة الشرائية، ثم يصنف تدخلات الحكومة إلى تدابير اقتصادية وتدابير اجتماعية.</p></div>
+          <div class="digital-fact-grid"><article><span>01</span><h3>مفهوم التضخم</h3><p>ارتفاع عام ومستمر في مستوى أسعار السلع والخدمات مع انخفاض القوة الشرائية للعملة.</p></article><article><span>02</span><h3>عوامل دولية</h3><p>الأزمات الاقتصادية، أسعار النفط، السياسات النقدية والحروب الإقليمية.</p></article><article><span>03</span><h3>تدابير اقتصادية</h3><p>الإصلاح الضريبي، ترشيد الدعم، دعم المدخلات الفلاحية ومهنيي النقل والقطاع السياحي.</p></article><article><span>04</span><h3>تدابير اجتماعية</h3><p>الدعم الاجتماعي المباشر، دعم شراء السكن، خلق فرص الشغل ودعم الأجور.</p></article></div>
+          <div class="platform-strip"><span class="overline">محاور البنك</span><div><b>المفهوم</b><b>الأسباب</b><b>الآثار</b><b>اقتصادية</b><b>اجتماعية</b><b>الخلاصة</b></div></div>
+        </section>
+        <section class="section digital-quiz-section container" id="inflation-quiz">
+          <div class="quiz-header"><div><span class="overline">02 / مساحة التحقق</span><h2>اختبر فهمك<br /><span>للتضخم بالمغرب.</span></h2></div><p>300 سؤالاً مستخرجاً من محتوى الملف، مقسمة إلى 6 دفعات من 50 سؤالاً.</p></div>
+          <div class="quiz-shell">
+            <div class="batch-heading"><div><span class="batch-label">بنك أسئلة التضخم بالمغرب</span><strong id="inflation-batch-summary">الدفعة 1 · 50 سؤالاً</strong></div><span class="batch-total">300 سؤال · 6 دفعات</span></div>
+            <div class="batch-select" id="inflation-batch-select" aria-label="اختيار دفعة أسئلة التضخم بالمغرب"></div>
+            <div class="quiz-meta"><span id="inflation-question-count">السؤال 01 <b>/ 50</b></span><span id="inflation-score-label">النقاط: 0</span></div><div class="progress-track"><div class="progress-bar" id="inflation-progress-bar"></div></div><div id="inflation-quiz-content" class="quiz-content"></div><div class="quiz-actions"><button id="inflation-next-btn" class="button button-primary" type="button" disabled>السؤال التالي <span>←</span></button><button id="inflation-restart-btn" class="button button-ghost" type="button" hidden>إعادة الدفعة <span>↻</span></button></div><div id="inflation-quiz-result" class="quiz-result" hidden></div>
+          </div>
+          <p class="source-note">المصدر: الملف المرفق «التضخم بالمغرب».</p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner"><div class="brand"><span class="brand-mark"><span></span><span></span><span></span></span><span class="brand-copy"><strong>مركز المراجعة</strong><small>ملفات تفاعلية</small></span></div><p>المعرفة الدقيقة، خطوة أولى نحو خدمة عمومية أقوى.</p><a href="#home" data-view-link="home" class="to-top">العودة للموضوعات ↑</a></div>
+    </footer>
+    <script>const BATCH_SIZE = 50;
+const BATCH_COUNT = 6;
+const letters = ['أ', 'ب', 'ج', 'د'];
+
+// 30 معطى مستخرج من الملف المرفق، تُصاغ منه 10 أسئلة تدريبية مختلفة لكل معطى.
+const facts = [
+  { topic: 'الشعار السنوي للجمارك المغربية سنة 2025', correct: 'الجمارك تفي بالتزاماتها بالكفاءة والأمن والازدهار', wrong: ['الجمارك تركز على الموانئ فقط', 'الجمارك من أجل التجارة الرقمية فقط', 'الجمارك تحارب التلوث البحري فقط'], note: 'هذا هو الشعار السنوي الوارد في الملف لسنة 2025.' },
+  { topic: 'موعد إطلاق الشعار السنوي للجمارك', correct: '26 يناير من كل سنة بمناسبة اليوم العالمي للجمارك', wrong: ['1 يناير من كل سنة', '7 نونبر من كل سنة', '30 يونيو من كل سنة'], note: 'تُصدر منظمة الجمارك العالمية شعاراً سنوياً في 26 يناير.' },
+  { topic: 'دور الشعار السنوي لسنة 2025', correct: 'تأكيد دور الجمارك في أمن سلسلة الإمداد وتسهيل التجارة والنمو المستدام', wrong: ['حصر عمل الجمارك في تحصيل الغرامات', 'إلغاء المراقبة على الحدود', 'تغيير أسماء الموانئ الوطنية'], note: 'يربط الشعار بين الكفاءة والأمن والازدهار الاقتصادي المستدام.' },
+  { topic: 'إنشاء مصلحة الجمارك المغربية', correct: '1918', wrong: ['1957', '1968', '1977'], note: 'أُنشئت مصلحة الجمارك سنة 1918.' },
+  { topic: 'تغيير تسمية مصلحة الجمارك', correct: '1957 إلى الإدارة العامة للجمارك', wrong: ['1918 إلى إدارة الموانئ', '1968 إلى إدارة الحدود', '1977 إلى إدارة التجارة'], note: 'شهدت سنة 1957 تغيير التسمية إلى الإدارة العامة للجمارك.' },
+  { topic: 'انضمام المغرب إلى منظمة الجمارك العالمية', correct: '1968', wrong: ['1918', '1957', '2018'], note: 'انضم المغرب إلى منظمة الجمارك العالمية سنة 1968.' },
+  { topic: 'الظهير الشريف المؤسس لإدارة الجمارك والضرائب غير المباشرة', correct: 'الظهير الشريف 1.77.339 سنة 1977', wrong: ['الظهير 1.18.339 سنة 1918', 'الظهير 1.57.196 سنة 1957', 'الظهير 2.25.018 سنة 2025'], note: 'أُحدثت الإدارة بموجب الظهير الشريف 1.77.339 سنة 1977.' },
+  { topic: 'عدد الموانئ والمحطات البحرية', correct: '38', wrong: ['18', '75', '6'], note: 'يتوفر التوزيع الجغرافي على 38 ميناءً ومحطة بحرية.' },
+  { topic: 'عدد المطارات الدولية', correct: '18', wrong: ['6', '38', '75'], note: 'يذكر الملف 18 مطاراً دولياً.' },
+  { topic: 'عدد مخازن التعشير', correct: '75', wrong: ['18', '38', '9'], note: 'يضم التوزيع الجغرافي 75 مخزن تعشير.' },
+  { topic: 'عدد المعابر الحدودية المذكورة', correct: '6', wrong: ['4', '9', '18'], note: 'يشير الملف إلى 6 معابر حدودية.' },
+  { topic: 'المعبر الحدودي جوج بغال', correct: 'يوجد بين وجدة ومغنية وهو مغلق حالياً', wrong: ['هو أكبر ميناء وطني', 'هو مطار دولي في طنجة', 'هو مخزن تعشير في الدار البيضاء'], note: 'ورد جوج بغال ضمن المعابر، مع الإشارة إلى أنه مغلق حالياً.' },
+  { topic: 'المعبر الحدودي الكركرات', correct: 'من أمثلة المعابر الحدودية البرية المذكورة', wrong: ['مديرية مركزية', 'محطة بحرية في الدار البيضاء', 'فرقة وطنية أُحدثت سنة 2018'], note: 'الكركرات من أمثلة المعابر الحدودية الواردة في الملف.' },
+  { topic: 'المدير العام الحالي حسب الملف', correct: 'عبد اللطيف العمراني', wrong: ['عبد اللطيف المنصوري', 'محمد أمين العلوي', 'إدريس الكتاني'], note: 'يسمي الملف المدير العام الحالي عبد اللطيف العمراني.' },
+  { topic: 'تاريخ تولي المدير العام الحالي منصبه', correct: 'منذ 7 نونبر 2022', wrong: ['منذ 26 يناير 2025', 'منذ سنة 1977', 'منذ 18 مارس 2018'], note: 'ورد أنه يشغل المنصب منذ 7 نونبر 2022.' },
+  { topic: 'المستوى الوطني في الهيكلة الإدارية', correct: '4 مديريات مركزية وقسم التفتيش', wrong: ['9 مديريات مينائية', '38 مديرية مركزية', 'مديرية جهوية واحدة فقط'], note: 'تضم البنية الوطنية 4 مديريات مركزية مع قسم التفتيش.' },
+  { topic: 'عدد المديريات الجهوية', correct: '9 مديريات جهوية', wrong: ['4 مديريات جهوية', '2 مديريتان جهويتان', '75 مديرية جهوية'], note: 'يتكون المستوى الجهوي من 9 مديريات جهوية.' },
+  { topic: 'المديريات المينائية', correct: 'مديريتان: طنجة المتوسط والدار البيضاء', wrong: ['4 مديريات: الرباط وفاس ومراكش وأكادير', '9 مديريات: بعدد الجهات', 'مديرية واحدة في الكركرات'], note: 'ذكر الملف مديريتين مينائيتين هما طنجة المتوسط والدار البيضاء.' },
+  { topic: 'أكبر ميناء وطني', correct: 'ميناء طنجة المتوسط', wrong: ['ميناء الدار البيضاء', 'ميناء أكادير', 'ميناء الناظور'], note: 'يصف الملف ميناء طنجة المتوسط بأنه الأكبر وطنياً.' },
+  { topic: 'طبيعة الفرق الجمركية', correct: 'فرق شبه عسكرية', wrong: ['فرق مدنية بلا صلاحيات مراقبة', 'فرق تجارية خاصة', 'فرق تابعة للمطارات فقط'], note: 'الفرق الجمركية شبه عسكرية وتقوم بالمراقبة ومكافحة الغش.' },
+  { topic: 'مجال عمل الفرق الجمركية', correct: 'مراقبة الحدود والطرق ومكافحة التهريب والتفتيش', wrong: ['تسيير شركات النقل فقط', 'إصدار الشعارات السنوية', 'بناء المحطات البحرية'], note: 'تتولى الفرق المراقبة ومكافحة التهريب والتفتيش في المراكز والطرق.' },
+  { topic: 'إحداث الفرقة الوطنية للجمارك', correct: 'سنة 2018 لمحاربة التهريب الكبير والجريمة المنظمة', wrong: ['سنة 1918 لتحصيل الضرائب', 'سنة 1957 لإدارة المطارات', 'سنة 2025 لتغيير الشعار'], note: 'أُحدثت الفرقة الوطنية سنة 2018 على المستوى الوطني.' },
+  { topic: 'المهمة الجبائية للجمارك', correct: 'تمثل مداخيل الجمارك 40% من ميزانية الدولة', wrong: ['تمثل 6% من الميزانية', 'تمثل 18% من الميزانية', 'لا علاقة لها بالميزانية'], note: 'توضح الوثيقة أن المداخيل الجمركية تمثل 40% من ميزانية الدولة.' },
+  { topic: 'المهمة الاقتصادية للجمارك', correct: 'دعم المقاولات وتسهيل المبادلات ومكافحة الغش التجاري', wrong: ['مراقبة الأنواع المهددة فقط', 'إعداد التقارير الإدارية فقط', 'حماية الممتلكات الثقافية فقط'], note: 'تشمل المهمة الاقتصادية دعم المقاولات وتسهيل التجارة ومكافحة الغش.' },
+  { topic: 'مهمة حماية المواطنين', correct: 'مراقبة المعايير الصحية والتقنية ومكافحة المخدرات والمنتجات الخطيرة', wrong: ['تحصيل 40% من الميزانية فقط', 'تغيير تسمية الإدارة', 'تسيير منظمة الجمارك العالمية'], note: 'ترتبط حماية المواطنين بالمعايير الصحية والتقنية والمخاطر المختلفة.' },
+  { topic: 'المهمة البيئية', correct: 'مراقبة النفايات السامة والمواد الضارة والأنواع المهددة', wrong: ['تحديد عدد المديريات الجهوية', 'إعداد الشعار السنوي', 'تسيير الموانئ التجارية'], note: 'المهمة البيئية تشمل مراقبة النفايات السامة والمواد الضارة والأنواع المهددة.' },
+  { topic: 'مهمة حماية التراث الوطني', correct: 'مكافحة تهريب الممتلكات الثقافية والاتجار غير المشروع بها', wrong: ['مراقبة المطارات الدولية فقط', 'تحصيل الضرائب غير المباشرة فقط', 'إحداث المديريات الجهوية'], note: 'تحمي الجمارك التراث الوطني من الاتجار غير المشروع بالممتلكات الثقافية.' },
+  { topic: 'المهمة الأمنية', correct: 'مكافحة غسل الأموال والتقليد', wrong: ['تحديد شعار منظمة الجمارك العالمية', 'إدارة مخازن التعشير فقط', 'تغيير التسمية سنة 1957'], note: 'تتضمن المهمة الأمنية محاربة غسل الأموال والتقليد.' },
+  { topic: 'مهام مفتشي الجمارك الأساسية', correct: 'المراقبة والتفتيش وإعداد الملفات والتقارير والتحقيق في الغش', wrong: ['تشييد الموانئ ووضع الميزانية', 'تحديد الشعار العالمي وإدارة المنظمة', 'تسيير شركات النقل الدولية'], note: 'تشمل مهام المفتشين المراقبة والتفتيش والملفات والتقارير والتحقيق في الغش.' },
+  { topic: 'مجال فحص مفتشي الجمارك', correct: 'فحص الأشخاص والبضائع في المطارات والموانئ والمحطات وغيرها', wrong: ['فحص الوثائق التاريخية فقط', 'فحص الموازنة العامة فقط', 'فحص المدريات الجهوية فقط'], note: 'يفحص المفتشون الأشخاص والبضائع في المطارات والموانئ والمحطات وغيرها.' }
+];
+
+const stems = [
+  'وفق الملف، ما المعلومة الصحيحة حول {topic}؟',
+  'أي اختيار يطابق المعطى الخاص بـ{topic}؟',
+  'ما الإجابة الدقيقة بخصوص {topic}؟',
+  'اختر العبارة الواردة في الملف عن {topic}.',
+  'عند مراجعة {topic}، ما الصحيح؟',
+  'ما التفصيل الذي يورده الملف حول {topic}؟',
+  'أي عبارة تلخص {topic}؟',
+  'ماذا ينبغي أن تتذكر عن {topic}؟',
+  'ما المعطى المرتبط بـ{topic}؟',
+  'حدد الإجابة الصحيحة المتعلقة بـ{topic}.'
+];
+
+function buildQuestionBank() {
+  return facts.flatMap((fact, factIndex) => stems.map((stem, variantIndex) => {
+    const shift = (factIndex + variantIndex) % 4;
+    const options = [fact.correct, ...fact.wrong];
+    const rotated = options.slice(shift).concat(options.slice(0, shift));
+    return {
+      q: stem.replace('{topic}', fact.topic),
+      options: rotated,
+      answer: (4 - shift) % 4,
+      note: fact.note,
+    };
+  }));
+}
+
+const questions = buildQuestionBank();
+let activeBatch = 0;
+let current = 0;
+let score = 0;
+let answered = false;
+let batchQuestions = questions.slice(0, BATCH_SIZE);
+
+const content = document.querySelector('#quiz-content');
+const nextBtn = document.querySelector('#next-btn');
+const restartBtn = document.querySelector('#restart-btn');
+const result = document.querySelector('#quiz-result');
+const count = document.querySelector('#question-count');
+const scoreLabel = document.querySelector('#score-label');
+const progress = document.querySelector('#progress-bar');
+const batchSelect = document.querySelector('#batch-select');
+const batchSummary = document.querySelector('#batch-summary');
+
+function setBatch(batchIndex) {
+  activeBatch = batchIndex;
+  current = 0;
+  score = 0;
+  batchQuestions = questions.slice(activeBatch * BATCH_SIZE, (activeBatch + 1) * BATCH_SIZE);
+  document.querySelectorAll('.batch-button').forEach((button) => button.classList.toggle('active', Number(button.dataset.batch) === activeBatch));
+  batchSummary.textContent = `الدفعة ${activeBatch + 1} · 50 سؤالاً`;
+  renderQuestion();
+}
+
+function renderQuestion() {
+  answered = false;
+  nextBtn.disabled = true;
+  nextBtn.hidden = false;
+  restartBtn.hidden = true;
+  result.hidden = true;
+  const item = batchQuestions[current];
+  count.innerHTML = `السؤال ${String(current + 1).padStart(2, '0')} <b>/ 50</b>`;
+  scoreLabel.textContent = `النقاط: ${score}`;
+  progress.style.width = `${((current + 1) / BATCH_SIZE) * 100}%`;
+  content.innerHTML = `
+    <span class="question-tag">الدفعة ${activeBatch + 1} من ${BATCH_COUNT} · سؤال ${String(current + 1).padStart(2, '0')}</span>
+    <h3 class="question-text">${item.q}</h3>
+    <div class="options" role="radiogroup" aria-label="اختيارات السؤال">
+      ${item.options.map((option, index) => `<button class="option" type="button" data-index="${index}" role="radio"><span class="option-letter">${letters[index]}</span><span>${option}</span></button>`).join('')}
+    </div>
+  `;
+  content.querySelectorAll('.option').forEach((button) => button.addEventListener('click', () => chooseAnswer(Number(button.dataset.index))));
+}
+
+function chooseAnswer(selected) {
+  if (answered) return;
+  answered = true;
+  const item = batchQuestions[current];
+  const buttons = [...content.querySelectorAll('.option')];
+  buttons.forEach((button, index) => {
+    button.disabled = true;
+    if (index === item.answer) button.classList.add('correct');
+    if (index === selected && selected !== item.answer) button.classList.add('wrong');
+  });
+  const isCorrect = selected === item.answer;
+  if (isCorrect) score += 1;
+  scoreLabel.textContent = `النقاط: ${score}`;
+  const feedback = document.createElement('div');
+  feedback.className = `feedback ${isCorrect ? 'good' : 'bad'}`;
+  feedback.innerHTML = `<strong>${isCorrect ? 'إجابة صحيحة' : 'ليست الإجابة الصحيحة'}</strong> — ${item.note}`;
+  content.appendChild(feedback);
+  nextBtn.disabled = false;
+  nextBtn.innerHTML = current === batchQuestions.length - 1 ? 'عرض نتيجة الدفعة <span>↙</span>' : 'السؤال التالي <span>←</span>';
+}
+
+function showResult() {
+  content.innerHTML = '';
+  nextBtn.hidden = true;
+  restartBtn.hidden = false;
+  progress.style.width = '100%';
+  count.textContent = `اكتملت الدفعة ${activeBatch + 1}`;
+  scoreLabel.textContent = `النقاط: ${score}`;
+  const percentage = Math.round((score / BATCH_SIZE) * 100);
+  let title = 'بداية موفقة';
+  let message = 'راجع المحاور مرة أخرى، ثم أعد الدفعة لترسيخ المعلومات.';
+  if (percentage >= 80) { title = 'إتقان رائع'; message = 'لديك إحاطة قوية بمحاور هذه الدفعة.'; }
+  else if (percentage >= 60) { title = 'أداء جيد'; message = 'استيعابك جيد، ومراجعة التفاصيل ستمنحك نقاطاً إضافية.'; }
+  result.hidden = false;
+  result.innerHTML = `<div class="result-ring"><div><strong>${score}/50</strong><small>${percentage}%</small></div></div><h3>${title}</h3><p>${message}</p><p class="batch-result-note">يمكنك الانتقال إلى دفعة أخرى من الأعلى أو إعادة هذه الدفعة.</p>`;
+}
+
+nextBtn.addEventListener('click', () => {
+  if (!answered) return;
+  if (current < batchQuestions.length - 1) { current += 1; renderQuestion(); } else showResult();
+});
+restartBtn.addEventListener('click', () => { current = 0; score = 0; renderQuestion(); });
+batchSelect?.addEventListener('click', (event) => {
+  const button = event.target.closest('.batch-button');
+  if (button) setBatch(Number(button.dataset.batch));
+});
+
+const menuToggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('.main-nav');
+menuToggle?.addEventListener('click', () => { const open = nav.classList.toggle('open'); menuToggle.setAttribute('aria-expanded', String(open)); });
+nav?.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => { nav.classList.remove('open'); menuToggle?.setAttribute('aria-expanded', 'false'); }));
+
+if (batchSummary) batchSummary.textContent = `الدفعة 1 · 50 سؤالاً`;
+renderQuestion();
+
+// بنك الانتقال الرقمي بالجماعات الترابية: 35 محوراً صريحاً × 10 صيغ = 350 سؤالاً.
+const digitalFacts = [
+  { topic: 'الجهة التي قادت جهود التحول الرقمي في المغرب حسب الملف', correct: 'المغرب تحت القيادة الرشيدة لجلالة الملك محمد السادس', wrong: ['منظمة الجمارك العالمية', 'المديريات المينائية فقط', 'الجماعات القروية وحدها'], note: 'يشير الملف إلى أن المغرب، تحت القيادة الرشيدة لجلالة الملك محمد السادس، كرس جهوداً كبيرة للتحول الرقمي.' },
+  { topic: 'الهدف العام من ثقافة التحول الرقمي', correct: 'فتح آفاق جديدة لتعزيز التنمية وتحسين الخدمات العمومية', wrong: ['إلغاء جميع الإدارات العمومية', 'حصر الخدمات في المدن الكبرى', 'استبدال القوانين بالمنصات'], note: 'يربط الملف الرقمنة بالتنمية وتحسين الخدمات العمومية.' },
+  { topic: 'أثر التكنولوجيا الرقمية على النجاعة الإدارية', correct: 'تحسين النجاعة الإدارية والرفع من جودة الخدمات', wrong: ['تعقيد المساطر الإدارية', 'تقليص جودة الخدمات', 'إلغاء التواصل مع المواطنين'], note: 'أكد الملف أهمية التكنولوجيا الرقمية في تحسين النجاعة الإدارية وجودة الخدمات.' },
+  { topic: 'أثر الرقمنة على ولوج المواطنين والمستثمرين', correct: 'تسهيل ولوج المواطنين والمستثمرين إلى الخدمات', wrong: ['منع المستثمرين من الولوج', 'حصر الخدمة في الحضور الشخصي', 'إلغاء الوثائق الإدارية كلياً'], note: 'تسهل الرقمنة الولوج إلى الخدمات بالنسبة للمواطنين والمستثمرين.' },
+  { topic: 'علاقة الرقمنة بالتنافسية والإنتاجية', correct: 'تعزيز التنافسية والإنتاجية', wrong: ['إضعاف التنافسية', 'توقيف الاستثمار', 'التركيز على الأرشيف الورقي فقط'], note: 'يبرز الملف دور التكنولوجيا الرقمية في تعزيز التنافسية والإنتاجية.' },
+  { topic: 'مبدأ الإدارة الرقمية المندمجة', correct: 'تعميم إدارة رقمية تسمح بالتشارك في المعطيات والمعلومات', wrong: ['عمل كل إدارة بمعزل عن الأخرى', 'منع تبادل المعلومات', 'إلغاء المؤسسات العمومية'], note: 'دعا الملف إلى تعميم الإدارة الرقمية بشكل مندمج.' },
+  { topic: 'المقصود بالرقمنة', correct: 'تحويل الوثائق والمعاملات إلى صيغ رقمية قابلة للمعالجة بالحواسيب', wrong: ['طبع الوثائق بعدد أكبر', 'تخزين الملفات الورقية فقط', 'إلغاء المعاملات الإدارية'], note: 'الرقمنة هي تحويل الوثائق والمعاملات إلى صيغ رقمية قابلة للمعالجة.' },
+  { topic: 'مثال على وثيقة قابلة للرقمنة', correct: 'رخص البناء أو عقود الازدياد أو رخص السياقة أو شواهد السكنى', wrong: ['الطرق السيارة فقط', 'الموانئ التجارية فقط', 'الشعارات الوطنية فقط'], note: 'ذكر الملف أمثلة مثل رخص البناء وعقود الازدياد ورخص السياقة وشواهد السكنى.' },
+  { topic: 'القانون 54.19', correct: 'ميثاق للمرافق العمومية يؤسس لخدمة عمومية شفافة وسهلة الولوج وعالية الجودة', wrong: ['قانون خاص بالموانئ', 'قانون ينظم التجارة الخارجية فقط', 'قانون يلغي الإدارة الرقمية'], note: 'جاء القانون 54.19 كميثاق للمرافق العمومية.' },
+  { topic: 'الرقم التعريفي الموحد في القانون 54.19', correct: 'رقم تعريفي موحد خاص بكل مرتفق', wrong: ['رقم خاص بكل مدينة فقط', 'رقم خاص بكل موظف دون المرتفق', 'رقم خاص بكل منصة أجنبية'], note: 'ينص الإطار المذكور على اعتماد رقم تعريفي موحد لكل مرتفق.' },
+  { topic: 'صفات الخدمة العمومية المنشودة في القانون 54.19', correct: 'الشفافية وسهولة الولوج وعلو الجودة', wrong: ['الغموض وصعوبة الولوج', 'البطء وغياب الجودة', 'الاعتماد على الورق فقط'], note: 'يؤسس القانون لخدمة عمومية شفافة وسهلة الولوج وعالية الجودة.' },
+  { topic: 'القانون 55.19', correct: 'القانون المتعلق بتبسيط المساطر والإجراءات الإدارية', wrong: ['قانون الجمارك والضرائب غير المباشرة', 'قانون يتعلق بالمطارات الدولية', 'قانون خاص بالتعمير فقط'], note: 'يرتبط القانون 55.19 بتبسيط المساطر والإجراءات الإدارية.' },
+  { topic: 'دور الرقمنة في القانون 55.19', correct: 'اعتمادها وسيلة أساسية لتحقيق أهداف تبسيط المساطر وتعزيز الثقة', wrong: ['اعتمادها لإلغاء الثقة', 'استعمالها لتعقيد الإجراءات', 'حصرها في الأرشيف التاريخي'], note: 'يعتمد القانون 55.19 الرقمنة وسيلة لتحقيق أهدافه وتعزيز الثقة بين الإدارة والمواطن.' },
+  { topic: 'منصة Rokhas.ma', correct: 'منصة لتدبير رخص التعمير', wrong: ['منصة للشكايات', 'منصة للوثائق الإدارية', 'منصة للتدبير المالي فقط'], note: 'تخصص Rokhas.ma لتدبير رخص التعمير.' },
+  { topic: 'منصة Chikaya.ma', correct: 'منصة لتقديم الشكايات', wrong: ['منصة لرخص التعمير', 'منصة للحالة المدنية', 'منصة لتدبير الموارد البشرية'], note: 'تستعمل Chikaya.ma لتقديم الشكايات الإدارية.' },
+  { topic: 'منصة Watiqa.ma', correct: 'منصة لطلب الوثائق الإدارية', wrong: ['منصة للجباية المحلية', 'منصة للمجالس', 'منصة للبنية التحتية الرقمية'], note: 'خصص الملف Watiqa.ma لطلب الوثائق الإدارية.' },
+  { topic: 'منصة Alhalamadan ia.ma', correct: 'منصة للحالة المدنية', wrong: ['منصة لرخص البناء', 'منصة للشكايات', 'منصة للنفقات العمومية'], note: 'وردت المنصة ضمن الخدمات المرتبطة بالحالة المدنية.' },
+  { topic: 'منصة Majaliss', correct: 'منصة لتدبير عمل المجالس', wrong: ['منصة لتدبير رخص السياقة', 'منصة للشكايات الإدارية', 'منصة للجباية المحلية'], note: 'تستخدم Majaliss لتدبير عمل المجالس.' },
+  { topic: 'منصة GID', correct: 'منصة لتدبير النفقات العمومية', wrong: ['منصة للحالة المدنية', 'منصة لرخص التعمير', 'منصة لتدبير الموارد البشرية'], note: 'يربط الملف GID بتدبير النفقات العمومية.' },
+  { topic: 'منصة GIR', correct: 'منصة للجباية المحلية', wrong: ['منصة للوثائق الإدارية', 'منصة للشكايات', 'منصة لتدبير المجالس'], note: 'يربط الملف GIR بالجباية المحلية.' },
+  { topic: 'منصة Indimaj', correct: 'منصة لتدبير الموارد البشرية', wrong: ['منصة لرخص التعمير', 'منصة للنفقات العمومية', 'منصة للحالة المدنية'], note: 'تخصص Indimaj لتدبير الموارد البشرية.' },
+  { topic: 'المنصات الوطنية كنتاج لورش الانتقال الرقمي', correct: 'تجسيد عملي للانتقال الرقمي في خدمات متعددة', wrong: ['دليل على التخلي عن الخدمات العمومية', 'وسائل خاصة بالتجارة فقط', 'مشاريع غير مرتبطة بالإدارة'], note: 'تجسد المنصات الوطنية إطلاق ورش الانتقال الرقمي في مجالات متنوعة.' },
+  { topic: 'الفئات التي تظهر لديها تحديات الرقمنة بشكل خاص', correct: 'الجماعات الترابية، وخصوصاً الجماعات القروية', wrong: ['المؤسسات البنكية فقط', 'الموانئ الدولية فقط', 'الشركات الأجنبية فقط'], note: 'يشدد الملف على استمرار تحديات تقنية، خصوصاً في الجماعات القروية.' },
+  { topic: 'ضعف البنيات التحتية الرقمية', correct: 'من التحديات التي تعيق تفعيل الرقمنة الكامل', wrong: ['نتيجة نهائية للرقمنة', 'منصة وطنية مستقلة', 'مهمة من مهام الحالة المدنية'], note: 'يذكر الملف ضعف البنيات التحتية الرقمية ضمن التحديات.' },
+  { topic: 'غياب التجهيزات الضرورية', correct: 'عائق تقني أمام الانتقال الرقمي', wrong: ['وسيلة لتسهيل الولوج', 'اسم منصة وطنية', 'مبدأ من مبادئ القانون 54.19'], note: 'يشير الملف إلى غياب التجهيزات الضرورية كأحد العوائق.' },
+  { topic: 'تقدم الأنظمة المعلوماتية', correct: 'من مظاهر التحديات التقنية المذكورة', wrong: ['شرط لجودة الخدمة', 'منصة لتقديم الشكايات', 'رقم تعريفي موحد'], note: 'ذكر الملف تقدم الأنظمة المعلوماتية ضمن الصعوبات المطروحة.' },
+  { topic: 'ضعف الربط بالإنترنت', correct: 'تحدٍّ يحد من تفعيل الرقمنة، خاصة في بعض الجماعات', wrong: ['منصة لتدبير المجالس', 'أثر مباشر للقانون 55.19', 'نوع من الوثائق الرقمية'], note: 'ضعف الربط بالإنترنت من التحديات التقنية التي أوردها الملف.' },
+  { topic: 'قدم البرمجيات', correct: 'عائق تقني أمام الإدارة الرقمية الحديثة', wrong: ['منصة وطنية للحالة المدنية', 'وسيلة لتعزيز التنافسية', 'مبدأ للشفافية'], note: 'تحدث الملف عن قدم بعض البرمجيات كعائق.' },
+  { topic: 'ضعف التنسيق بين الوزارات والمؤسسات', correct: 'تحدٍّ مؤسساتي يعرقل التشارك في المعطيات', wrong: ['وظيفة منصة Rokhas.ma', 'هدف القانون 54.19', 'مثال على الرقمنة الفردية'], note: 'أشار الملف إلى ضعف التنسيق بين الوزارات والمؤسسات.' },
+  { topic: 'استمرار الطرق التقليدية في بعض الجماعات', correct: 'من مظاهر عدم التفعيل الكامل للرقمنة', wrong: ['دليل على الإدارة الذكية', 'منصة للنفقات العمومية', 'مقتضى للرقم التعريفي الموحد'], note: 'لا تزال بعض الجماعات تستعمل طرقاً تقليدية حسب الملف.' },
+  { topic: 'شرط نجاح ورش الرقمنة', correct: 'لا يقتصر على اقتناء الأجهزة والمنصات', wrong: ['يتحقق بشراء الحواسيب فقط', 'يتطلب حذف التكوين', 'يتحقق بإلغاء القوانين'], note: 'خلاصة الملف تؤكد أن نجاح الرقمنة لا يقتصر على اقتناء الأجهزة والمنصات.' },
+  { topic: 'الإصلاح العميق المرتبط بالرقمنة', correct: 'إصلاح النظام التعليمي والتكوين المهني', wrong: ['إصلاح الموانئ فقط', 'تغيير أسماء المنصات', 'تقليص الكفاءات الرقمية'], note: 'يتطلب التحول الرقمي إصلاحاً عميقاً للتعليم والتكوين المهني.' },
+  { topic: 'الغاية من التكوين في المجال الرقمي', correct: 'إنتاج كفاءات ملائمة لمتطلبات العصر الرقمي', wrong: ['الاستغناء عن الموظفين', 'إيقاف الخدمات العمومية', 'الاعتماد على طرق تقليدية'], note: 'يربط الملف التكوين بإنتاج كفاءات ملائمة لمتطلبات العصر الرقمي.' },
+  { topic: 'الإدارة الذكية في أفق الانتقال الرقمي', correct: 'مستقبل ينبغي للمغرب أن يستعد له من اليوم', wrong: ['مشروع لا علاقة له بالإدارة', 'عودة إلى الوثائق الورقية', 'منصة خاصة بالجباية فقط'], note: 'يخلص الملف إلى أن المستقبل هو للإدارة الذكية وأن الاستعداد يجب أن يبدأ اليوم.' },
+  { topic: 'سبب اعتبار الرقمنة أولوية وطنية', correct: 'لأنها تجمع بين التنمية وتحسين الخدمات والنجاعة وتيسير الولوج', wrong: ['لأنها تلغي الحاجة إلى القوانين', 'لأنها تخص القطاع الخاص فقط', 'لأنها تستبدل التكوين بالبرمجيات'], note: 'يطرح الملف الرقمنة كأولوية وطنية لما توفره من فرص للتنمية وتحسين الخدمات العمومية.' }
+];
+
+function buildDigitalQuestionBank() {
+  return digitalFacts.flatMap((fact, factIndex) => stems.map((stem, variantIndex) => {
+    const shift = (factIndex + variantIndex) % 4;
+    const options = [fact.correct, ...fact.wrong];
+    const rotated = options.slice(shift).concat(options.slice(0, shift));
+    return { q: stem.replace('{topic}', fact.topic), options: rotated, answer: (4 - shift) % 4, note: fact.note };
+  }));
+}
+
+class DigitalQuiz {
+  constructor() {
+    this.questions = buildDigitalQuestionBank();
+    this.batchCount = Math.ceil(this.questions.length / BATCH_SIZE);
+    this.batch = 0; this.current = 0; this.score = 0; this.answered = false;
+    this.content = document.querySelector('#digital-quiz-content');
+    this.next = document.querySelector('#digital-next-btn');
+    this.restart = document.querySelector('#digital-restart-btn');
+    this.result = document.querySelector('#digital-quiz-result');
+    this.count = document.querySelector('#digital-question-count');
+    this.scoreLabel = document.querySelector('#digital-score-label');
+    this.progress = document.querySelector('#digital-progress-bar');
+    this.summary = document.querySelector('#digital-batch-summary');
+    this.selector = document.querySelector('#digital-batch-select');
+    this.questionsForBatch = [];
+    this.selector?.addEventListener('click', (event) => { const button = event.target.closest('.batch-button'); if (button) this.setBatch(Number(button.dataset.batch)); });
+    this.next?.addEventListener('click', () => { if (!this.answered) return; if (this.current < this.questionsForBatch.length - 1) { this.current += 1; this.render(); } else this.showResult(); });
+    this.restart?.addEventListener('click', () => { this.current = 0; this.score = 0; this.render(); });
+    this.setBatch(0);
+  }
+  setBatch(batch) { this.batch = batch; this.current = 0; this.score = 0; this.questionsForBatch = this.questions.slice(batch * BATCH_SIZE, (batch + 1) * BATCH_SIZE); this.selector?.querySelectorAll('.batch-button').forEach((button) => button.classList.toggle('active', Number(button.dataset.batch) === batch)); if (this.summary) this.summary.textContent = `الدفعة ${batch + 1} · 50 سؤالاً`; this.render(); }
+  render() {
+    this.answered = false; this.next.disabled = true; this.next.hidden = false; this.restart.hidden = true; this.result.hidden = true;
+    const item = this.questionsForBatch[this.current];
+    this.count.innerHTML = `السؤال ${String(this.current + 1).padStart(2, '0')} <b>/ 50</b>`; this.scoreLabel.textContent = `النقاط: ${this.score}`; this.progress.style.width = `${((this.current + 1) / BATCH_SIZE) * 100}%`;
+    this.content.innerHTML = `<span class="question-tag">الدفعة ${this.batch + 1} من ${this.batchCount} · سؤال ${String(this.current + 1).padStart(2, '0')}</span><h3 class="question-text">${item.q}</h3><div class="options" role="radiogroup" aria-label="اختيارات السؤال">${item.options.map((option, index) => `<button class="option" type="button" data-index="${index}" role="radio"><span class="option-letter">${letters[index]}</span><span>${option}</span></button>`).join('')}</div>`;
+    this.content.querySelectorAll('.option').forEach((button) => button.addEventListener('click', () => this.choose(Number(button.dataset.index))));
+  }
+  choose(selected) {
+    if (this.answered) return; this.answered = true; const item = this.questionsForBatch[this.current]; const buttons = [...this.content.querySelectorAll('.option')];
+    buttons.forEach((button, index) => { button.disabled = true; if (index === item.answer) button.classList.add('correct'); if (index === selected && selected !== item.answer) button.classList.add('wrong'); });
+    const good = selected === item.answer; if (good) this.score += 1; this.scoreLabel.textContent = `النقاط: ${this.score}`;
+    const feedback = document.createElement('div'); feedback.className = `feedback ${good ? 'good' : 'bad'}`; feedback.innerHTML = `<strong>${good ? 'إجابة صحيحة' : 'ليست الإجابة الصحيحة'}</strong> — ${item.note}`; this.content.appendChild(feedback);
+    this.next.disabled = false; this.next.innerHTML = this.current === this.questionsForBatch.length - 1 ? 'عرض نتيجة الدفعة <span>↙</span>' : 'السؤال التالي <span>←</span>';
+  }
+  showResult() { this.content.innerHTML = ''; this.next.hidden = true; this.restart.hidden = false; this.progress.style.width = '100%'; this.count.textContent = `اكتملت الدفعة ${this.batch + 1}`; this.scoreLabel.textContent = `النقاط: ${this.score}`; const percentage = Math.round((this.score / BATCH_SIZE) * 100); const title = percentage >= 80 ? 'إتقان رائع' : percentage >= 60 ? 'أداء جيد' : 'بداية موفقة'; this.result.hidden = false; this.result.innerHTML = `<div class="result-ring"><div><strong>${this.score}/50</strong><small>${percentage}%</small></div></div><h3>${title}</h3><p>يمكنك إعادة هذه الدفعة أو اختيار دفعة أخرى من الأعلى.</p>`; }
+}
+
+const digitalQuiz = new DigitalQuiz();
+
+// مرسوم البذلة الرسمية: 50 محوراً صريحاً × 10 صيغ = 500 سؤال، في 10 دفعات.
+const uniformFacts = [
+  ['رقم المرسوم', 'المرسوم رقم 2.21.439', ['المرسوم 2.08.431 فقط','المرسوم 1.77.339','المرسوم 5.19.055'], 'المرسوم رقم 2.21.439 هو النص موضوع المراجعة.'],
+  ['تاريخ تحرير المرسوم', 'فاتح شعبان 1443 الموافق لـ4 مارس 2022', ['2 شعبان 1429 الموافق لـ4 أغسطس 2008','26 يناير 2025','17 فبراير 2022 فقط'], 'حرر المرسوم بالرباط في فاتح شعبان 1443 (4 مارس 2022).'],
+  ['موضوع المرسوم', 'سن نظام البذلة والشارات والخصائص ولوازم التجهيز لموظفي إدارة الجمارك والضرائب غير المباشرة', ['تنظيم الموانئ فقط','تحديد الشعار السنوي للجمارك','تنظيم الحالة المدنية'], 'هذا هو العنوان والمجال العام للمرسوم.'],
+  ['المرجعية القانونية الأصلية', 'الظهير الشريف بمثابة قانون رقم 1.77.339 الصادر في 25 شوال 1397 (9 أكتوبر 1977)', ['القانون 55.19','المرسوم 2.08.431 فقط','القانون 54.19'], 'يحيل المرسوم إلى الظهير الشريف المحدث لإدارة الجمارك والضرائب غير المباشرة.'],
+  ['اجتماع مجلس الحكومة المتعلق بالنص', '17 فبراير 2022', ['4 مارس 2022','14 أبريل 2022','2 شعبان 1429'], 'وردت المصادقة في اجتماع مجلس الحكومة بتاريخ 17 فبراير 2022.'],
+  ['نشر المرسوم', 'الجريدة الرسمية عدد 7082 بتاريخ 14 أبريل 2022', ['الجريدة الرسمية عدد 431','14 أبريل 2008','الجريدة الرسمية عدد 2025'], 'حدد الملف عدد الجريدة الرسمية وتاريخها.'],
+  ['تعريف البذلة الرسمية', 'مجموع الملابس والرموز والشارات واللوازم المقررة للموظف أثناء أداء مهامه', ['ملابس مدنية يختارها الموظف','الملابس الرياضية فقط','شارة القبعة وحدها'], 'البذلة نظام متكامل وليس قطعة واحدة.'],
+  ['تحمل مصاريف البذلة', 'تتحمل الإدارة مصاريف اقتناء وتسليم مكونات البذلة ولوازمها وفق النصوص', ['يتحملها الموظف دائماً','تتحملها الجماعة الترابية','تتحملها منظمة دولية'], 'الإدارة هي التي تتولى المصاريف والتسليم حسب القواعد المعتمدة.'],
+  ['قاعدة النظافة والسلوك', 'يلتزم الموظف بالنظافة وحسن الهندام والظهور اللائق بالبذلة', ['ارتداء أي مكون دون عناية','مزج البذلة بالملابس المدنية','إخفاء الشارات'], 'تفرض البذلة سلوكاً وانضباطاً ومظهراً لائقاً.'],
+  ['مزج مكونات البذلة', 'يمنع مزج مكونات أصناف البذلة المختلفة أو مزجها بملابس مدنية', ['يسمح بالمزج دائماً','يلزم المزج في الصيف','يسمح به للمتدربين فقط'], 'من قواعد الارتداء عدم المزج بين المكونات أو الأصناف.'],
+  ['أصناف البذلة الرسمية', 'البذلة النظامية والبذلة الميدانية وبذلة الاستعراض', ['شتوية وصيفية فقط','بحرية وجوية فقط','مدنية ورياضية فقط'], 'يقسم المرسوم البذلة إلى ثلاثة أصناف أساسية.'],
+  ['البذلة النظامية', 'تستعمل في العمل والمناسبات والمهام التي تتطلب المظهر النظامي', ['تستعمل للتدريب الرياضي فقط','تستعمل لإتلاف المحجوزات فقط','تستعمل خارج أوقات العمل حصراً'], 'البذلة النظامية هي الصنف الرسمي المعتاد.'],
+  ['البذلة الميدانية', 'تخصص للمهام والعمليات الميدانية والتدريب والرماية ومكافحة المخدرات', ['تخصص للاستقبالات فقط','تخصص للمناسبات الدبلوماسية','تخصص للموظفين الإداريين خارج الميدان'], 'يربط المرسوم البذلة الميدانية بطبيعة المهام العملية.'],
+  ['بذلة الاستعراض', 'تخصص للاستعراضات والمراسم بالنسبة للفئات المحددة في المرسوم', ['تخصص للعمل اليومي داخل المكتب','تخصص للسباحة','تخصص للتكوين النظري فقط'], 'لبذلة الاستعراض مكونات وشروط ارتداء خاصة.'],
+  ['الفئات المستفيدة', 'الموظفون التابعون لإدارة الجمارك والضرائب غير المباشرة حسب رتبهم ومهامهم', ['كل موظفي الدولة دون استثناء','المرتفقون','موظفو الجماعات فقط'], 'يحدد النص الاستفادة بحسب الانتماء والرتبة والمهام.'],
+  ['سترة الذكور الشتوية للرتب الدنيا', 'سترة زرقاء فاتحة بأزرار فضية وفتحة واحدة للرتب 6 و7', ['سترة ذهبية بفتحتين','سترة بيضاء بلا أزرار','سترة سوداء للرتب 1 و2'], 'يفرق المرسوم بين السترة حسب الرتبة.'],
+  ['سترة الذكور الشتوية للرتب العليا', 'سترة بأزرار ذهبية وفتحتين للرتب 8 فما فوق', ['سترة فضية بفتحة واحدة','قميص صيفي قصير','سترة ميدانية خضراء'], 'الأزرار الذهبية والفتحتان من خصائص هذه الفئة.'],
+  ['سروال الذكور الشتوي', 'سروال كحلي مع شريط أو جديلة مميزة بحسب الرتبة', ['سروال أبيض دون أي شريط','سروال رياضي','سروال بني مدني'], 'يرتبط لون السروال وتزيينه بالبذلة النظامية.'],
+  ['قميص الذكور', 'قميص أزرق سماوي بياقة وأزرار محددة في المرسوم', ['قميص أحمر بلا أزرار','قميص مدني بأي لون','قميص أسود رياضي'], 'حدد النص لون القميص وشكله وعدد أزراره.'],
+  ['المعطف الواقي للذكور', 'معطف واق من المطر كحلي ببطانة قابلة للإزالة ويحمل العلامة والرمز الجمركيين', ['معطف أبيض بلا علامة','سترة صوفية فقط','معطف مدني قصير'], 'من خصائص المعطف البطانة القابلة للإزالة والعلامات المميزة.'],
+  ['المعطف القصير للرتب العليا', 'معطف قصير كحلي مخصص للرتب العليا المحددة في المرسوم', ['معطف صيفي أبيض','صديرية عاكسة','سترة تدريب رياضي'], 'يظهر هذا المكون ضمن الملابس النظامية الشتوية.'],
+  ['الكنزة الصوفية', 'كنزة صوفية كحلية بشريط سماوي ورمز أو علامة جمركية', ['كنزة حمراء بلا رمز','قميص صيفي','سترة استعراض بيضاء'], 'تحدد الكنزة ولونها وشريطها ضمن مكونات الشتاء.'],
+  ['القميص الصيفي', 'قميص أزرق سماوي بأكمام طويلة، وتضاف الأكمام القصيرة حسب الرتب المحددة', ['قميص أخضر ميداني فقط','قميص مدني أبيض','قميص صوفي شتوي'], 'ينظم المرسوم القميص الصيفي بحسب الرتبة.'],
+  ['قبعة البذلة النظامية', 'قبعة سوداء بشريط أزرق فاتح وعليها الشارة المقررة', ['قبعة رياضية بلا شارة','قبعة بيضاء للكل','خوذة ميدانية دائماً'], 'القبعة جزء من المكونات النظامية وتحمل شارة.'],
+  ['الكتفيات', 'تحمل الكتفيات شارات الرتب وتثبت حسب موضعها وشكل البذلة', ['تحمل اسم المدينة فقط','تستعمل للأحذية','لا علاقة لها بالرتبة'], 'الكتفيات من مواضع إظهار الرتبة.'],
+  ['ربطة العنق', 'تكون ضمن مكونات البذلة النظامية عند الحالات التي يحددها المرسوم', ['تمنع دائماً','تستعمل مع البذلة الرياضية فقط','تستبدل بالوشاح المدني'], 'تحدد شروط ارتداء ربطة العنق بحسب الصنف والمناسبة.'],
+  ['شارة القبعة للرتب 6 و7', 'شارة فضية تتضمن نجمة وغصني غار ومينا زرقاء بأبعاد محددة', ['شارة ذهبية بلا نجمة','شارة حمراء فقط','شارة بلا غصني غار'], 'يفرق النص شارة القبعة حسب فئات الرتب.'],
+  ['شارة القبعة للرتب 8 إلى 11', 'شارة ذهبية بأبعاد أكبر مخصصة لهذه الرتب', ['شارة فضية صغيرة فقط','شارة سوداء بلا رمز','شارة ميدانية خضراء'], 'تتغير مادة الشارة وحجمها للرتب العليا.'],
+  ['شارة القبعة للرتبة 11 فما فوق', 'تجمع بين إطار أو مكونات ذهبية ومكون داخلي فضي حسب الرتبة', ['تكون مدنية بلا لون','تكون زرقاء بالكامل','تلغى بعد الترقية'], 'للرتب العليا خصائص مميزة في شارة القبعة.'],
+  ['شارة الطوق', 'شارة تثبت على ياقة البذلة وتحددها خصائص وأبعاد المرسوم', ['شارة تثبت على الحذاء','شارة خاصة بالقبعة فقط','شارة لا علاقة لها بالبذلة'], 'الطوق هو موضع مميز من مواضع الشارات.'],
+  ['شارة الفرقة', 'شارة تدل على الفرقة أو الوحدة وتوضع وفق الموضع المقرر', ['شارة للمرتفقين','شارة للراتب المالي','شارة تستعمل في الوثائق فقط'], 'يحدد المرسوم شارة الفرقة ضمن الشارات المميزة.'],
+  ['شارات الرتب', 'تظهر على الكتفيات ومواضع أخرى وفق نوع البذلة', ['تظهر على الحذاء فقط','تمنع أثناء العمل','تستعمل دون ترخيص بعد التقاعد'], 'للرتبة شارات ومواضع ارتداء محددة.'],
+  ['إظهار الترقية', 'لا يحمل الموظف شارة الرتبة الجديدة إلا بعد الترخيص الكتابي من السلطة المختصة', ['يحملها فوراً دون ترخيص','لا يغيرها أبداً','يستعمل شارة زميله'], 'اشترط المرسوم ترخيصاً كتابياً لحمل شارات الدرجة بعد الترقية.'],
+  ['البذلة الميدانية ومكافحة المخدرات', 'تستعمل في المهام المرتبطة بمكافحة المخدرات والتدخلات الميدانية', ['تستعمل في حفلات الاستعراض فقط','تستعمل في الأرشيف','تستعمل في السفر الشخصي'], 'طبيعة المهمة تحدد اختيار البذلة الميدانية.'],
+  ['البذلة الميدانية والتدريب', 'تستعمل أثناء التدريب والرماية والتمارين والمهام العملية', ['تمنع في التدريب','تستعمل في المكاتب فقط','تستعمل للمناسبات الرسمية حصراً'], 'ذكر المرسوم التدريب والرماية ضمن حالات الاستعمال.'],
+  ['لوازم المهمة', 'تشمل اللوازم المقررة بحسب طبيعة المهمة، مثل معدات الاتصال والحماية عند الحاجة', ['لوازم شخصية غير نظامية','أدوات مكتبية فقط','ملابس مدنية'], 'تختلف اللوازم بحسب طبيعة العمل والمهام المسندة.'],
+  ['لوازم الصحة والسلامة', 'تسلم اللوازم الواقية الضرورية للمهام التي تتطلب حماية وصحة مهنية', ['تلغى في العمل الميداني','تخصص للزوار','تستبدل دائماً بملابس مدنية'], 'ينص المرسوم على لوازم مرتبطة بالصحة والسلامة.'],
+  ['الصديرية العاكسة', 'تستعمل عند المهام والحالات التي تتطلب وضوح الموظف وسلامته في الميدان', ['تستعمل في الاستعراض فقط','تمنع في الطرق','تستعمل بديلاً عن كل البذل'], 'ارتداء الصدرية مرتبط بمتطلبات المهمة والسلامة.'],
+  ['الفرق الدراجية', 'لها ملابس ولوازم خاصة تراعي قيادة الدراجات والحماية أثناء العمل', ['تستعمل بذلة الاستعراض دائماً','لا تحتاج لأي تجهيز','تتبع الزي المدني'], 'خصص المرسوم مقتضيات للموظفين الدراجين.'],
+  ['الفرق البحرية', 'لها مكونات خاصة تناسب المهام البحرية وتراعي طبيعة الوسط', ['تستعمل ملابس شتوية مكتبية فقط','لا تحمل أي شارة','تستعمل بذلة الدراجين'], 'أفرد النص مقتضيات للفرق البحرية.'],
+  ['ملابس الاستعراض للذكور', 'تتضمن المكونات النظامية الخاصة بالاستعراض مع الشارات واللوازم المقررة', ['قميصاً مدنياً بلا شارة','بذلة ميدانية فقط','ملابس رياضية'], 'لبذلة الاستعراض مكونات خاصة بالذكور.'],
+  ['ملابس الاستعراض للإناث', 'تتضمن المكونات النسائية المحددة في المرسوم مع الشارات واللوازم النظامية', ['تقتصر على قبعة دون بذلة','ملابس مدنية فقط','بذلة الدراجين حصراً'], 'حدد المرسوم أيضاً مكونات بذلة الاستعراض للإناث.'],
+  ['استرجاع البذلة', 'تسترجع الإدارة البذلة ومكوناتها عند انتهاء علاقة أو وضعية تبرر ذلك وفق النص', ['تبقى للموظف دائماً','تسلم للمرتفق','تتلف فور التسليم دون جرد'], 'ينظم المرسوم حالات استرجاع البذلة.'],
+  ['الإعفاء من الارتداء', 'يمكن للإدارة إعفاء الموظف لأسباب مهنية أو بناء على طلب معلل ووفق قرار الجهة المختصة', ['يتم الإعفاء شفهياً دائماً','لا يمكن الإعفاء مطلقاً','يمنحه أي زميل'], 'الإعفاء استثناء منظم بقرار وسبب.'],
+  ['إتلاف المكونات غير الصالحة', 'تتولى الإدارة إتلاف الملابس والشارات واللوازم والمعدات التي أصبحت غير صالحة للاستعمال', ['يتولاها الموظف في منزله','تباع للعموم','تحتفظ بها الإدارة دون إجراء'], 'نصت المادة 29 على الإتلاف الإداري للمكونات غير الصالحة.'],
+  ['ضياع البذلة أو مكوناتها', 'يدلي الموظف بتصريح ضياع منجز من المصالح الأمنية المختصة لاتخاذ الإجراءات الإدارية', ['يكتفي بتصريح شفهي','لا يبلغ الإدارة','يستبدلها مباشرة من السوق'], 'اشترط النص تصريحاً أمنياً بالضياع.'],
+  ['المرسوم المنسوخ', 'ينسخ المرسوم رقم 2.08.431 الصادر في 2 شعبان 1429 (4 أغسطس 2008)', ['ينسخ القانون 55.19','ينسخ الظهير 1.77.339','ينسخ المرسوم 2.21.439'], 'المادة 30 تنص على نسخ المرسوم السابق الخاص بالبذلة.'],
+  ['تنفيذ المرسوم', 'يسند إلى وزيرة الاقتصاد والمالية والوزيرة المنتدبة المكلفة بالانتقال الرقمي وإصلاح الإدارة كل فيما يخصها', ['إلى وزير الداخلية وحده','إلى منظمة الجمارك العالمية','إلى الجماعات الترابية'], 'تحدد المادة 31 سلطات التنفيذ.'],
+  ['موقع تحرير المرسوم', 'الرباط', ['الدار البيضاء','طنجة المتوسط','وجدة'], 'ورد في خاتمة المرسوم أنه حرر بالرباط.'],
+  ['الموقعون على المرسوم', 'عزيز أخنوش، نادية فتاح، وغيتة مزور', ['ثلاثة مديرين جهويين','موظفو الجمارك فقط','رئيس منظمة الجمارك العالمية'], 'تظهر أسماء الموقعين في خاتمة المرسوم.']
+].map(([topic, correct, wrong, note]) => ({ topic, correct, wrong, note }));
+
+function buildUniformQuestionBank() {
+  return uniformFacts.flatMap((fact, factIndex) => stems.map((stem, variantIndex) => {
+    const shift = (factIndex + variantIndex) % 4;
+    const options = [fact.correct, ...fact.wrong];
+    const rotated = options.slice(shift).concat(options.slice(0, shift));
+    return { q: stem.replace('{topic}', fact.topic), options: rotated, answer: (4 - shift) % 4, note: fact.note };
+  }));
+}
+
+class UniformQuiz extends DigitalQuiz {
+  constructor() {
+    super();
+    this.questions = buildUniformQuestionBank();
+    this.batchCount = Math.ceil(this.questions.length / BATCH_SIZE);
+    this.content = document.querySelector('#uniform-quiz-content'); this.next = document.querySelector('#uniform-next-btn'); this.restart = document.querySelector('#uniform-restart-btn'); this.result = document.querySelector('#uniform-quiz-result'); this.count = document.querySelector('#uniform-question-count'); this.scoreLabel = document.querySelector('#uniform-score-label'); this.progress = document.querySelector('#uniform-progress-bar'); this.summary = document.querySelector('#uniform-batch-summary'); this.selector = document.querySelector('#uniform-batch-select');
+    this.selector.innerHTML = Array.from({ length: this.batchCount }, (_, i) => `<button class="batch-button${i === 0 ? ' active' : ''}" type="button" data-batch="${i}"><span>${String(i + 1).padStart(2, '0')}</span>الدفعة ${['الأولى','الثانية','الثالثة','الرابعة','الخامسة','السادسة','السابعة','الثامنة','التاسعة','العاشرة'][i]}</button>`).join('');
+    this.selector.addEventListener('click', (event) => { const button = event.target.closest('.batch-button'); if (button) this.setBatch(Number(button.dataset.batch)); });
+    this.next.addEventListener('click', () => { if (!this.answered) return; if (this.current < this.questionsForBatch.length - 1) { this.current += 1; this.render(); } else this.showResult(); }); this.restart.addEventListener('click', () => { this.current = 0; this.score = 0; this.render(); }); this.setBatch(0);
+  }
+}
+
+const uniformQuiz = new UniformQuiz();
+
+// ملف التضخم بالمغرب: 30 محوراً صريحاً × 10 صيغ = 300 سؤال في 6 دفعات.
+const inflationFacts = [
+  ['تعريف التضخم', 'ظاهرة اقتصادية تتسم بارتفاع عام ومستمر في مستوى أسعار السلع والخدمات', ['انخفاض مؤقت في سعر سلعة واحدة','ارتفاع الأجور فقط','زيادة الإنتاج دون تغير الأسعار'], 'يعرف الملف التضخم بارتفاع عام ومستمر في الأسعار.'],
+  ['أثر التضخم على العملة', 'انخفاض القوة الشرائية للعملة', ['ارتفاع القوة الشرائية دائماً','ثبات قيمة العملة بالضرورة','اختفاء العملة من التداول'], 'يرتبط التضخم بانخفاض القوة الشرائية للعملة.'],
+  ['وضع التضخم في الاقتصاد العالمي', 'بات التضخم ظاهرة تطارد الاقتصادات العالمية', ['ظاهرة خاصة بالمغرب فقط','ظاهرة انتهت نهائياً','ظاهرة تخص قطاع النقل وحده'], 'يقدم الملف التضخم كظاهرة عالمية.'],
+  ['الأزمات الاقتصادية كعامل للتضخم', 'تساهم الأزمات الاقتصادية في نشوء موجات التضخم', ['تمنع ارتفاع الأسعار','لا علاقة لها بالاقتصاد','تخفض الأسعار دائماً'], 'ذكر الملف الأزمات الاقتصادية ضمن العوامل المؤدية للتضخم.'],
+  ['أسعار النفط والتضخم', 'التغيرات في أسعار النفط من العوامل التي ساهمت في موجات التضخم', ['لا تؤثر في الأسعار','تخص السكن فقط','تؤدي دائماً إلى انخفاض التضخم'], 'أورد الملف أسعار النفط ضمن العوامل المؤثرة.'],
+  ['السياسات النقدية والتضخم', 'تعد السياسات النقدية من العوامل المرتبطة بموجات التضخم', ['تخص التعليم فقط','لا ترتبط بالأسعار','تلغي الحاجة إلى الإنتاج'], 'أشار الملف إلى السياسات النقدية كعامل من عوامل التضخم.'],
+  ['الحروب الإقليمية', 'تساهم الحروب الإقليمية في زيادة الضغوط التضخمية', ['تخفض الأسعار بالضرورة','تؤثر في الرياضة فقط','لا علاقة لها بالاقتصاد'], 'وردت الحروب الإقليمية ضمن العوامل المسببة للموجات التضخمية.'],
+  ['تأثر المغرب بالتضخم', 'تأثر الاقتصاد المغربي بارتفاع الأسعار وتراجع القدرة الشرائية للمواطنين', ['لم يتأثر إطلاقاً','تأثر بانخفاض الأسعار فقط','تأثر قطاع السياحة دون المواطنين'], 'يؤكد الملف أن المغرب لم يكن بمنأى عن الظاهرة.'],
+  ['أثر ارتفاع الأسعار على المجتمع', 'يقلل القدرة الشرائية للمواطنين', ['يزيد القدرة الشرائية تلقائياً','يلغي الحاجة إلى الدعم','يحسن الادخار دائماً'], 'من أبرز آثار التضخم تراجع القدرة الشرائية.'],
+  ['شرط مواجهة التضخم', 'تتطلب مواجهة التضخم استراتيجيات متعددة وفعالة', ['إجراءً واحداً فقط','إلغاء السياسات الاجتماعية','الاعتماد على الاستيراد وحده'], 'يؤكد الملف تعدد التدابير المطلوبة.'],
+  ['السياسة النقدية الناجعة', 'تعد من الاستراتيجيات المقترحة لتقليل تأثير التضخم', ['تخص الثقافة فقط','تزيد الغموض المالي','تستبدل الإنتاج بالدعم'], 'اقترح الملف صنع سياسة نقدية ناجعة.'],
+  ['تحسين الإنتاجية', 'من التدابير اللازمة لمواجهة التضخم وتحقيق الاستقرار', ['من أسباب إلغاء الاستثمار','لا علاقة له بالاقتصاد','يقتصر على القطاع السياحي'], 'ذكر الملف تحسين الإنتاجية ضمن الاستراتيجيات.'],
+  ['السياسات الاجتماعية', 'تهدف إلى حماية الفئات الأكثر هشاشة', ['تستهدف الشركات الأجنبية فقط','تلغي التضامن الاجتماعي','تقتصر على الضرائب'], 'يربط الملف السياسات الاجتماعية بحماية الفئات الهشة.'],
+  ['سؤال الملف المركزي', 'كيف واجهت الحكومة التضخم؟', ['كيف ألغت الحكومة الإدارة؟','ما تاريخ إنشاء الجمارك؟','كيف أنشئت منصة الشكايات؟'], 'طرح الملف هذا السؤال لتقسيم عرضه.'],
+  ['تصميم الملف', 'محور اقتصادي ومحور اجتماعي لمواجهة التضخم', ['محور قانوني ومحور جمركي','محور رياضي ومحور ثقافي','محور سياحي فقط'], 'قسم الملف الموضوع إلى تدابير اقتصادية وتدابير اجتماعية.'],
+  ['الإصلاح الضريبي', 'يشمل تبسيط الإجراءات الضريبية وتوسيع قاعدة الضرائب', ['إلغاء كل الضرائب','رفع تعقيد الإجراءات','حصر الضرائب في قطاع واحد'], 'عرض الملف الإصلاح الضريبي بهذا الشكل.'],
+  ['هدف تعزيز الإيرادات العامة', 'يساهم الإصلاح الضريبي في تعزيز الإيرادات العامة', ['يقلل الإيرادات دائماً','يلغي الدعم الاجتماعي','يمنع الإنتاج الفلاحي'], 'من أهداف الإصلاح الضريبي تعزيز الإيرادات العامة.'],
+  ['الإصلاح الضريبي والقطاعات المتضررة', 'يساهم في تخفيف الضغط على القطاعات الاقتصادية الأكثر تضرراً من التضخم', ['يزيد الضغط عليها حتماً','يستهدف الأسر فقط','لا يتصل بالاقتصاد'], 'أشار الملف إلى تخفيف الضغط عن القطاعات المتضررة.'],
+  ['ترشيد الدعم الحكومي', 'توجيه الدعم بشكل أكثر فعالية نحو الفئات والمؤسسات الأكثر حاجة', ['إلغاء الدعم كلياً','توزيعه دون استهداف','توجيهه إلى الفئات الأقل حاجة'], 'التدبير هو ترشيد الدعم وتوجيهه بفعالية.'],
+  ['دعم المدخلات الفلاحية', 'يشمل البذور والأسمدة وغيرها من المواد الداخلة في الإنتاج الفلاحي', ['يشمل السيارات فقط','يقتصر على السكن','يستهدف السياحة وحدها'], 'ذكر الملف البذور والأسمدة كأمثلة.'],
+  ['هدف دعم المدخلات الفلاحية', 'توفير المواد الفلاحية الكافية في السوق الوطنية', ['رفع أسعارها دائماً','منع الإنتاج الوطني','تقليص العرض في السوق'], 'يربط الملف الدعم بتوفير المواد الفلاحية للسوق.'],
+  ['دعم مهنيي النقل العمومي', 'يهدف إلى تجنب الزيادة في تذاكر النقل', ['يهدف إلى رفع التذاكر','يلغي النقل العمومي','يخصص للسكن'], 'أورد الملف هذا الهدف صراحة.'],
+  ['دعم القطاع السياحي', 'خصص للقطاع السياحي والقطاعات المتضررة ذات الدور في تحريك الاقتصاد', ['خصص للمؤسسات التعليمية فقط','أوقف النشاط السياحي','لا علاقة له بالاقتصاد'], 'شمل الدعم السياحة وكل القطاعات المتضررة.'],
+  ['الدعم الاجتماعي المباشر', 'يساعد الأسر في مواجهة ارتفاع الأسعار وتمكينها من اقتناء المواد الأساسية على الأقل', ['يستهدف الشركات فقط','يمنع اقتناء المواد الأساسية','يقتصر على النقل'], 'هذا من أبرز التدابير الاجتماعية في الملف.'],
+  ['برنامج دعم شراء السكن', 'يمكن الأسر من الحصول على سكن قار بأثمنة مناسبة', ['يخصص للمواد الفلاحية','يرفع ثمن السكن','يستهدف النقل العمومي'], 'قدم الملف دعم شراء السكن كتدبير اجتماعي.'],
+  ['خلق فرص الشغل', 'يهدف إلى تحريك العجلة الاقتصادية', ['يوقف النمو','يقلل الإنتاجية','يقتصر على الدعم الضريبي'], 'ربط الملف خلق فرص الشغل بتحريك الاقتصاد.'],
+  ['دعم رواتب الموظفين', 'يشمل القطاعين العام والخاص لتعزيز القدرة الشرائية', ['يشمل القطاع العام فقط حسب الملف','يخفض الأجور','يستهدف السياحة فقط'], 'ذكر الملف دعم رواتب الموظفين في القطاعين.'],
+  ['حوافز الشركات', 'توجه إلى الشركات التي تحافظ على مستويات التوظيف', ['تمنح للشركات التي تلغي الوظائف','تستهدف الأسر فقط','تمنع التوظيف'], 'الحوافز تشجع الحفاظ على مستويات التوظيف.'],
+  ['أثر التدابير الاجتماعية والوظيفية', 'تعزيز القدرة الشرائية للمواطنين وتحفيز النمو الاقتصادي', ['إضعاف القدرة الشرائية','إيقاف النمو','رفع الأسعار فقط'], 'يخلص الملف إلى هذين الأثرين.'],
+  ['الاستقرار الاقتصادي المستدام', 'يتطلب جهوداً متواصلة وتعاوناً بين جميع الفاعلين', ['يتحقق بإجراء مؤقت واحد','لا يحتاج إلى تعاون','يتحقق بإلغاء السياسات الاجتماعية'], 'هذه خلاصة خاتمة الملف.']
+].map(([topic, correct, wrong, note]) => ({ topic, correct, wrong, note }));
+
+function buildInflationQuestionBank() {
+  return inflationFacts.flatMap((fact, factIndex) => stems.map((stem, variantIndex) => {
+    const shift = (factIndex + variantIndex) % 4;
+    const options = [fact.correct, ...fact.wrong];
+    const rotated = options.slice(shift).concat(options.slice(0, shift));
+    return { q: stem.replace('{topic}', fact.topic), options: rotated, answer: (4 - shift) % 4, note: fact.note };
+  }));
+}
+
+class InflationQuiz extends DigitalQuiz {
+  constructor() {
+    super();
+    this.questions = buildInflationQuestionBank(); this.batchCount = Math.ceil(this.questions.length / BATCH_SIZE);
+    this.content = document.querySelector('#inflation-quiz-content'); this.next = document.querySelector('#inflation-next-btn'); this.restart = document.querySelector('#inflation-restart-btn'); this.result = document.querySelector('#inflation-quiz-result'); this.count = document.querySelector('#inflation-question-count'); this.scoreLabel = document.querySelector('#inflation-score-label'); this.progress = document.querySelector('#inflation-progress-bar'); this.summary = document.querySelector('#inflation-batch-summary'); this.selector = document.querySelector('#inflation-batch-select');
+    this.selector.innerHTML = Array.from({ length: this.batchCount }, (_, i) => `<button class="batch-button${i === 0 ? ' active' : ''}" type="button" data-batch="${i}"><span>${String(i + 1).padStart(2, '0')}</span>الدفعة ${['الأولى','الثانية','الثالثة','الرابعة','الخامسة','السادسة'][i]}</button>`).join('');
+    this.selector.addEventListener('click', (event) => { const button = event.target.closest('.batch-button'); if (button) this.setBatch(Number(button.dataset.batch)); });
+    this.next.addEventListener('click', () => { if (!this.answered) return; if (this.current < this.questionsForBatch.length - 1) { this.current += 1; this.render(); } else this.showResult(); }); this.restart.addEventListener('click', () => { this.current = 0; this.score = 0; this.render(); }); this.setBatch(0);
+  }
+}
+
+const inflationQuiz = new InflationQuiz();
+
+
+// الجهوية المتقدمة بالمغرب: محاور مستخرجة من الدراسة × 10 صيغ.
+const regionRaw = [
+["النص الدستوري المؤطر للتنظيم الترابي في الفصل الأول من دستور 2011","تنظيم لامركزي يقوم على الجهوية المتقدمة","تنظيم مركزي صرف","تنظيم فدرالي","تنظيم قائم على الحكم الذاتي فقط"],
+["الباب المخصص للجهات والجماعات الترابية الأخرى في دستور 2011","الباب التاسع","الباب الثالث","الباب السادس","الباب الثاني عشر"],
+["نطاق الفصول المخصصة للجهات في الباب التاسع","من الفصل 135 إلى الفصل 164","من الفصل 1 إلى الفصل 20","من الفصل 100 إلى الفصل 120","من الفصل 170 إلى الفصل 190"],
+["عدد الجهات التي قُسّمت إليها المملكة","اثنتا عشرة جهة","ست جهات","ثماني جهات","سبع عشرة جهة"],
+["تاريخ المصادقة على أول تقسيم إداري للمملكة","سنة 1959","سنة 1971","سنة 1997","سنة 2015"],
+["الفترة التي شهدت تكريس المبادئ الدستورية للجهوية المتقدمة","2011-2015","1959-1971","2018-2021","1997-2002"],
+["الفترة 2015-2018 في مسار الجهوية المتقدمة","مرحلة تأسيسية تزامنت مع إحداث وتفعيل هياكل مجالس الجهات","مرحلة إلغاء الجهات","مرحلة تجميد الاختصاصات","مرحلة التقييم النهائي للتجربة"],
+["القانون التنظيمي المتعلق بالجهات","القانون التنظيمي 111.14","القانون التنظيمي 112.14","القانون التنظيمي 113.14","القانون التنظيمي 130.13"],
+["القانون التنظيمي المتعلق بالعمالات والأقاليم","القانون التنظيمي 112.14","القانون التنظيمي 111.14","القانون التنظيمي 113.14","القانون التنظيمي 59.11"],
+["القانون التنظيمي المتعلق بالجماعات","القانون التنظيمي 113.14","القانون التنظيمي 111.14","القانون التنظيمي 112.14","القانون التنظيمي 34.21"],
+["سنة صدور القوانين التنظيمية للجماعات الترابية بمستوياتها الثلاثة","2015","2011","2018","2021"],
+["الفصل الدستوري المحدد للموارد المالية للجهات","الفصل 145","الفصل 142","الفصل 1","الفصل 164"],
+["أنواع الموارد المالية للجهات حسب دستور 2011","موارد ذاتية، وموارد مرصودة من الدولة، وموارد منقولة","موارد ذاتية فقط","تحويلات الدولة فقط","هبات خارجية فقط"],
+["الشرط المقترن بنقل الدولة اختصاصاً إلى الجهات","تحويل الموارد المطابقة له","موافقة البرلمان الأوروبي","إلغاء ميزانية الجهة","تعيين والٍ جديد"],
+["أبرز الموارد الاستثنائية المتاحة للجماعات الترابية","القروض","الغرامات الجمركية","رسوم الحدود","عائدات الخصخصة"],
+["الفصل الدستوري المنظم لصندوقي التأهيل الاجتماعي والتضامن بين الجهات","الفصل 142","الفصل 145","الفصل 135","الفصل 154"],
+["هدف صندوق التأهيل الاجتماعي","سد العجز في التنمية البشرية والبنيات التحتية الأساسية والتجهيزات","تمويل الحملات الانتخابية","أداء رواتب موظفي الجماعات","تغطية نفقات تنقل الرؤساء"],
+["هدف صندوق التضامن بين الجهات","التوزيع المتكافئ للموارد للتقليص من التفاوتات بين الجهات","دعم المقاولات الأجنبية","تمويل الدفاع الوطني","تسديد ديون الدولة الخارجية"],
+["مدة إحداث صندوق التأهيل الاجتماعي حسب الدستور","لفترة معينة","بصفة دائمة","لمدة قرن","لسنة واحدة فقط"],
+["نسبة إمدادات الدولة التي تستحوذ عليها خمس جهات","51%","25%","37.5%","80%"],
+["النسبة الموزعة على أساس معيار عدد السكان","37.5%","51%","12%","75%"],
+["أثر التحويلات المالية للدولة على التفاوتات بين الجهات","تزداد الفوارق بعد التحويلات لأنها تتجه أكثر نحو الجهات الأغنى","تختفي الفوارق نهائياً","تتساوى الجهات في الموارد","تنخفض الفوارق بشكل كبير"],
+["مبدأ التدبير الحر","سلطة التداول بكيفية ديمقراطية وسلطة تنفيذ المداولات والمقررات","سلطة تعيين العمال والولاة","سلطة سنّ القوانين الوطنية","سلطة الفصل في النزاعات القضائية"],
+["القسم المخصص لحسن تطبيق مبدأ التدبير الحر في القانون التنظيمي 111.14","الباب الثامن","الباب الأول","الباب الخامس","الباب الأخير"],
+["ارتباط مبدأ التدبير الحر","بمبدأ الحكامة وحسن التدبير والتدقيق المالي وشفافية الولوج","بمبدأ المركزة الإدارية","بمبدأ الوصاية المطلقة","بمبدأ السرية المالية"],
+["المرجع المنظم لرقمنة مساطر وخدمات الجماعات الترابية","دورية وزير الداخلية عدد 7175D بتاريخ 26 أكتوبر 2021","ظهير شريف سنة 1959","مرسوم سنة 1977","دورية وزير المالية سنة 2015"],
+["غاية ورش الرقمنة بالجماعات الترابية","نجاعة أكبر في إعداد وتنفيذ وتقييم التدبير المالي وإرساء التدبير القائم على النتائج","إلغاء المجالس المنتخبة","زيادة الرسوم المحلية","تقليص الاختصاصات"],
+["مراحل تدبير الجماعات الترابية التي ينبغي رقمنتها","الإعداد والتنفيذ، بدءاً من الالتزام حتى الأداء","مرحلة الإعداد فقط","مرحلة الأداء فقط","مرحلة التقييم فقط"],
+["مظاهر الإكراهات المالية للجهة","هشاشة الموارد وضعف الإنفاق الجهوي وعدم استقلالية القرار المالي","وفرة الموارد والفائض","غياب أي نفقات تسيير","تمويل ذاتي كامل"],
+["سبب تداخل الاختصاصات بين الفاعلين الترابيين","غموض التشريع وتعدد المتدخلين","وضوح النصوص القانونية","غياب الفاعلين الرسميين","إلغاء الاختصاصات الذاتية"],
+["وضعية المالية بين مجالس الجهات وباقي الجماعات الترابية","مجالس العمالات والأقاليم وأغلب الجماعات تعاني اختناقاً مالياً مقارنة بمجالس الجهات","الجهات أفقر من الجماعات","لا فرق بينها","الجماعات أغنى من الجهات"],
+["ملاحظة الدراسة حول نفقات التسيير","الجانب الإداري ما زال يغطي نسبة كبيرة من الإنفاق الترابي","نفقات التسيير منعدمة","نفقات التجهيز تفوق كل النفقات","الجهات لا تنفق على الموظفين"],
+["نتيجة هيمنة نفقات التسيير على الجماعات الترابية","تتحول إلى وحدات تميل إلى الاستهلاك وتفاقم العجز","تحقق فائضاً مالياً دائماً","تتخلص من الاستهلاك","تقلص مديونيتها"],
+["مظهر الصراع السياسي داخل المجالس المنتخبة","تصادمات وصراعات خلال الدورات تمس هيبتها وتعيق التنمية","إجماع تام على القرارات","غياب المعارضة تماماً","تحالفات دائمة لا تتغير"],
+["أزمة التمثيلية المؤسساتية للجهة ترتبط بـ","التقطيع الترابي غير القار وضعف الإحساس بالانتماء","تثبيت التقطيع منذ الاستقلال","كثرة الموارد المالية","غياب المنتخبين"],
+["سبب أزمة الشرعية التي تعانيها المؤسسات المنتخبة ترابياً","غياب ضمانات الشفافية والنزاهة في العمليات الانتخابية ونخب محلية ضعيفة","وفرة الضمانات الانتخابية","غياب الانتخابات كلياً","تعيين المنتخبين من المركز"],
+["نوع الاستقلالية المفتقدة للإطار المؤسساتي في علاقته بالمركز","مؤسساتية ومالية ووظيفية","عسكرية فقط","دينية فقط","لغوية فقط"],
+["مدخل تحسين أداء الخدمات الترابية","التدبير بالأهداف والرؤية الاستراتيجية مع أهداف قابلة للقياس","التدبير الارتجالي","تقليص عدد الموظفين فقط","إلغاء التخطيط"],
+["العنصر المعتبر القلب النابض للبنيان الإداري","العنصر البشري","الآليات الورقية","الميزانية السنوية","الرقابة القبلية فقط"],
+["وظيفة التقييم في تدبير الجماعات الترابية","رفع مؤشرات الفعالية والجودة والنجاعة وتفادي تبديد الإمكانيات","زيادة التحويلات المالية","تقليص الانتخابات","تعويض المجالس المنتخبة"],
+["الاستقلال المالي للجماعات الترابية يقاس أساساً بـ","درجة التمويل الذاتي","عدد الموظفين","مساحة الجهة","عدد الأحزاب"],
+["الهدف من النظام الجبائي الترابي الجديد","نظام جبائي ترابي ذو مردودية يخلق التوازن بين التراب والإنسان","إلغاء جميع الضرائب المحلية","نقل الجباية إلى الخارج","جعل الجباية سرية"],
+["أحد أهداف الجهوية المتقدمة المعلنة","إرساء عدالة مجالية لفائدة كافة المواطنين","تمركز السلطة في العاصمة","إلغاء الاختصاصات الجهوية","المساس بسيادة الدولة"],
+["علاقة الجهوية المتقدمة بسيادة الدولة","تتم دون المساس بسيادة الدولة وكيانها","تعوّض سيادة الدولة","تلغي الوحدة الوطنية","تجعل الجهات مستقلة سياسياً"],
+["أهم مرجعية بُنيت عليها الجهوية المتقدمة","الخطب الملكية السامية","الاتفاقيات التجارية الدولية","الدستور الفرنسي","القانون الجنائي"],
+["الهيئة التي استلهمت من الخطب الملكية في بلورة مقترحاتها","اللجنة الاستشارية للجهوية","اللجنة الوطنية للانتخابات","المجلس الأعلى للحسابات","مجلس المنافسة"],
+["الباحث صاحب الدراسة وجامعته","باحماد إسماعيل، جامعة مولاي إسماعيل بمكناس","سناء حمر الرأس، جامعة محمد الخامس","هشام مليح، جامعة الأخوين","المختار حيمود، جامعة القاضي عياض"],
+["تصميم الدراسة","مطلبان: المنجزات ثم التحديات والآفاق المستقبلية","ثلاثة أبواب فقط","فصل واحد دون مطالب","أربعة محاور متساوية"],
+["أبرز تحدٍّ يهدد نجاح الجهوية المتقدمة","التفاوت في القدرات والموارد بين الجهات واستمرار الفوارق التنموية","تساوي الجهات في الموارد","غياب التنسيق عن الحاجة","فائض الأطر المؤهلة"],
+["ما يلزم لضمان تناغم السياسات والبرامج","تعزيز التنسيق بين مستويات الحكم المركزي والجهوي","فصل المركز عن الجهات","إلغاء البرامج الجهوية","التخلي عن التخطيط"],
+["التزام الدولة تجاه الجماعات الترابية خلال مدة انتداب المجالس","وضع آليات وأدوات المواكبة والمساندة لبلوغ حكامة جديدة","سحب اختصاصاتها","حل المجالس","وقف التحويلات"],
+["الرهان الأساسي على الجهوية اليوم","التنمية الشاملة وتحديث البنية المؤسساتية للدولة ومحاربة الفوارق المجالية","تقليص عدد السكان","إلغاء الحكامة","تقليص الديمقراطية"]
+].concat([
+["مبدأ التدبير الحر الذي تقوم عليه الجهوية المتقدمة","يمنح الجهات والجماعات صلاحيات واسعة في التخطيط والتنمية وإدارة الموارد","يمنح الدولة وحدها سلطة التخطيط","يلغي الاختصاصات الذاتية","يقتصر على المجال الأمني"],
+["الوضع القانوني لكل جهة","شخصية اعتبارية واستقلال مالي وإداري","وصاية كاملة بلا شخصية قانونية","تبعية مالية مطلقة للمركز","شخصية سياسية مستقلة عن الدولة"],
+["الرسالة الملكية الموجهة إلى المشاركين في المناظرة الوطنية الأولى للجهوية المتقدمة","تثمين مبادرة المناظرة حول تقدم تفعيل ورش الجهوية المتقدمة","إعلان إلغاء الجهوية","تعديل الدستور مباشرة","حل مجالس الجهات"],
+["وصف الرسالة الملكية لورش الجهوية المتقدمة","ورش مهيكل واستراتيجي كبير","ورش ثانوي ظرفي","ورش اختياري مؤقت","ورش تقني صرف"],
+["كيفية تجسيد ربط المسؤولية بالمحاسبة في الجماعات الترابية","توسيع تدخل الهيئات الرقابية بتقييم السياسات العمومية الترابية","تقليص الرقابة","إلغاء التدقيق المالي","منع نشر الحسابات"],
+["دور المالية الترابية في الجسم الإداري الترابي","تبعث الروح فيه وتجعله قادراً على تنفيذ السياسة الاقتصادية والاجتماعية للمجالس المنتخبة","لا دور لها","تقتصر على جمع الرسوم","تعوّض المجالس المنتخبة"],
+["شرط ممارسة الجماعات الترابية لاختصاصاتها","توفر الموارد المالية الضرورية","موافقة وزارة الخارجية","تعيين رئيس المجلس","غياب الميزانية"],
+["مصدر الإشارة إلى رفع التحويلات المالية من الدولة وتمكين الجماعات من موارد استثنائية","ملخص التقرير العام حول النموذج التنموي، أبريل 2021","تقرير الجمارك لسنة 2025","دستور 1962","القانون المالي لسنة 1959"],
+["أثر التقطيع الترابي غير القار","يضعنا في كل مرة أمام جهات مختلفة كلياً عن سابقاتها","يرسّخ الإحساس بالانتماء","يضمن استقرار الجهات","يعزز الشرعية الانتخابية"],
+["الفاعلون في صناعة السياسات العمومية الترابية","هيئات رسمية وفاعلون غير رسميين","هيئات رسمية فقط","القطاع الخاص فقط","المواطنون فقط"],
+["طبيعة القرار الترابي","صناعة جماعية لفريق من الفاعلين تختلف مساهمة كل منهم","قرار فردي للوالي","قرار برلماني حصراً","قرار قضائي"],
+["وصف الجهوية في الدراسة من حيث أدوات إشراك الساكنة","وسيلة ديمقراطية مثلى لإشراك الساكنة في تدبير شؤونهم","وسيلة لإقصاء الساكنة","أداة للمركزة","إجراء شكلي بلا أثر"],
+["الغاية من الجهوية المتقدمة على مستوى إصلاح هياكل الدولة","السير المتدرج على درب اللامركزية واللاتمركز الفعليين والديمقراطية المعمقة والحكامة الجيدة","التمركز الكامل للسلطة","إلغاء اللامركزية","تجميد التحديث الإداري"],
+["ما يجب تقويته لجعل المجالس الجهوية فاعلاً أساسياً في التنمية","قدرات المنتخبين وموظفي الإدارات الترابية","عدد الأحزاب","سلطة الوصاية","النفقات الإدارية"],
+["الأساس المالي للتخطيط الترابي","التأسيس القانوني لنظام مالي يتلاءم مع التخطيط الترابي وتجد خططه أسسها في الميزانية السنوية","الاعتماد على الهبات فقط","غياب الميزانية","القروض الخارجية حصراً"],
+["الجهوية المتقدمة في مسار اللامركزية","تتويج لمسار اللامركزية والديمقراطية على المستوى الترابي","قطيعة مع اللامركزية","بداية أول تقسيم إداري","رجوع إلى المركزة"],
+["شرط نجاح التجربة حسب خلاصة الدراسة","العمل التشاركي المتكامل وتجاوز العقبات بروح الابتكار والمسؤولية المشتركة","الاعتماد على الدولة وحدها","تجاهل التحديات","تقليص المشاركة"],
+["نتيجة غياب الوسائل المالية والقانونية الواضحة لوضع البرامج التنموية","تحد كبير من قدرة الوحدات اللامركزية على ممارسة اختصاصاتها التنموية","تعزيز الاستقلال المالي","فائض في الميزانية","سهولة التنفيذ"],
+["الوصف الذي تعطيه الدراسة لواقع التدبير بالجهة حين تغيب الشروط اللازمة","نظام شكلي يفتقر إلى شروط التدبير الجهوي التنموي الفعال","نظام مثالي","نظام فدرالي","نظام مستقر مالياً"]
+]);
+const regionFacts = regionRaw.map((r) => ({ topic: r[0], correct: r[1], wrong: [r[2], r[3], r[4]], note: 'الإجابة الصحيحة: ' + r[1] + '.' }));
+function buildRegionQuestionBank() {
+  return regionFacts.flatMap((fact, factIndex) => stems.map((stem, variantIndex) => {
+    const shift = (factIndex + variantIndex) % 4;
+    const options = [fact.correct, ...fact.wrong];
+    const rotated = options.slice(shift).concat(options.slice(0, shift));
+    return { q: stem.replace('{topic}', fact.topic), options: rotated, answer: (4 - shift) % 4, note: fact.note };
+  }));
+}
+class RegionQuiz {
+  constructor() {
+    this.questions = buildRegionQuestionBank();
+    this.batchCount = Math.ceil(this.questions.length / BATCH_SIZE);
+    this.batch = 0; this.current = 0; this.score = 0; this.answered = false;
+    this.content = document.querySelector('#region-quiz-content');
+    this.next = document.querySelector('#region-next-btn');
+    this.restart = document.querySelector('#region-restart-btn');
+    this.result = document.querySelector('#region-quiz-result');
+    this.count = document.querySelector('#region-question-count');
+    this.scoreLabel = document.querySelector('#region-score-label');
+    this.progress = document.querySelector('#region-progress-bar');
+    this.summary = document.querySelector('#region-batch-summary');
+    this.selector = document.querySelector('#region-batch-select');
+    this.questionsForBatch = [];
+    this.selector?.addEventListener('click', (event) => { const button = event.target.closest('.batch-button'); if (button) this.setBatch(Number(button.dataset.batch)); });
+    this.next?.addEventListener('click', () => { if (!this.answered) return; if (this.current < this.questionsForBatch.length - 1) { this.current += 1; this.render(); } else this.showResult(); });
+    this.restart?.addEventListener('click', () => { this.current = 0; this.score = 0; this.render(); });
+    this.setBatch(0);
+  }
+  setBatch(batch) { this.batch = batch; this.current = 0; this.score = 0; this.questionsForBatch = this.questions.slice(batch * BATCH_SIZE, (batch + 1) * BATCH_SIZE); this.selector?.querySelectorAll('.batch-button').forEach((button) => button.classList.toggle('active', Number(button.dataset.batch) === batch)); if (this.summary) this.summary.textContent = `الدفعة ${batch + 1} · 50 سؤالاً`; this.render(); }
+  render() {
+    this.answered = false; this.next.disabled = true; this.next.hidden = false; this.restart.hidden = true; this.result.hidden = true;
+    const item = this.questionsForBatch[this.current];
+    this.count.innerHTML = `السؤال ${String(this.current + 1).padStart(2, '0')} <b>/ ${this.questionsForBatch.length}</b>`; this.scoreLabel.textContent = `النقاط: ${this.score}`; this.progress.style.width = `${((this.current + 1) / this.questionsForBatch.length) * 100}%`;
+    this.content.innerHTML = `<span class="question-tag">الدفعة ${this.batch + 1} من ${this.batchCount} · سؤال ${String(this.current + 1).padStart(2, '0')}</span><h3 class="question-text">${item.q}</h3><div class="options" role="radiogroup" aria-label="اختيارات السؤال">${item.options.map((option, index) => `<button class="option" type="button" data-index="${index}" role="radio"><span class="option-letter">${letters[index]}</span><span>${option}</span></button>`).join('')}</div>`;
+    this.content.querySelectorAll('.option').forEach((button) => button.addEventListener('click', () => this.choose(Number(button.dataset.index))));
+  }
+  choose(selected) {
+    if (this.answered) return; this.answered = true; const item = this.questionsForBatch[this.current]; const buttons = [...this.content.querySelectorAll('.option')];
+    buttons.forEach((button, index) => { button.disabled = true; if (index === item.answer) button.classList.add('correct'); if (index === selected && selected !== item.answer) button.classList.add('wrong'); });
+    const good = selected === item.answer; if (good) this.score += 1; this.scoreLabel.textContent = `النقاط: ${this.score}`;
+    const feedback = document.createElement('div'); feedback.className = `feedback ${good ? 'good' : 'bad'}`; feedback.innerHTML = `<strong>${good ? 'إجابة صحيحة' : 'ليست الإجابة الصحيحة'}</strong> — ${item.note}`; this.content.appendChild(feedback);
+    this.next.disabled = false; this.next.innerHTML = this.current === this.questionsForBatch.length - 1 ? 'عرض نتيجة الدفعة <span>↙</span>' : 'السؤال التالي <span>←</span>';
+  }
+  showResult() { this.content.innerHTML = ''; this.next.hidden = true; this.restart.hidden = false; this.progress.style.width = '100%'; this.count.textContent = `اكتملت الدفعة ${this.batch + 1}`; this.scoreLabel.textContent = `النقاط: ${this.score}`; const percentage = Math.round((this.score / this.questionsForBatch.length) * 100); const title = percentage >= 80 ? 'إتقان رائع' : percentage >= 60 ? 'أداء جيد' : 'بداية موفقة'; this.result.hidden = false; this.result.innerHTML = `<div class="result-ring"><div><strong>${this.score}/${this.questionsForBatch.length}</strong><small>${percentage}%</small></div></div><h3>${title}</h3><p>يمكنك إعادة هذه الدفعة أو اختيار دفعة أخرى من الأعلى.</p>`; }
+}
+
+
+const regionQuiz = new RegionQuiz();
+
+
+// الهجرة القانونية وغير القانونية بالمغرب.
+const migrRaw = [
+["تعريف الهجرة في مقدمة الدراسة","ظاهرة اجتماعية قديمة تتجدد مع الزمن، ينتقل فيها الأفراد من بلد إلى آخر بحثاً عن فرص أفضل للحياة والعمل","ظاهرة حديثة ظهرت بعد الألفية الثالثة","ظاهرة سياسية خاصة بالمغرب وحده","ظاهرة موسمية مرتبطة بالسياحة فقط"],
+["مكانة الهجرة في تاريخ المغرب","جزء لا يتجزأ من تاريخ البلاد","حدث عابر محدود الأثر","ظاهرة حديثة جداً","ظاهرة غائبة عن المغرب"],
+["وجهة الموجات الأولى لهجرة المغاربة","أوروبا ثم باقي أقطار العالم","أمريكا اللاتينية فقط","آسيا فقط","دول الخليج فقط"],
+["من دوافع الهجرة المتعلقة بالعمل","البحث عن فرص عمل أكثر استقراراً","البحث عن عطلة طويلة","تجنب الضرائب فقط","الرغبة في تغيير اللغة"],
+["من دوافع الهجرة المتعلقة بالمعيشة والتعليم","السعي لتحسين مستوى التعليم والمعيشة","التخلص من الدراسة","البحث عن الشهرة","هروب من الخدمة العسكرية"],
+["الظروف التي يهرب منها بعض المهاجرين","الظروف الاقتصادية الصعبة في بلدهم","وفرة الشغل","ارتفاع الأجور","تحسن الخدمات العمومية"],
+["الإشكالية المطروحة في الدراسة","الدوافع الحقيقية وراء هجرة المغاربة والتحديات التي يواجهونها في تحسين ظروف عيشهم","أثر الهجرة على المناخ","تاريخ الأحزاب المغربية","مستقبل التجارة الدولية"],
+["تصميم الدراسة","محوران: الدوافع الحقيقية ثم التحديات","ثلاثة محاور متساوية","مطلبان فقط","فصل واحد بلا محاور"],
+["المحور الأول في الدراسة","الدوافع الحقيقية التي تقف وراء هجرة المغاربة","التحديات التي يواجهها المهاجرون","الحلول المقترحة","التوصيات النهائية"],
+["المحور الثاني في الدراسة","التحديات التي يواجهها المهاجرون المغاربة في سعيهم لتحسين ظروف عيشهم","دوافع الهجرة","تاريخ الهجرة","نتائج الاستفتاء"],
+["القاسم المشترك بين الهجرة القانونية وغير القانونية","السعي وراء تحسين الظروف المعيشية","الرغبة في السياحة","الاستثمار العقاري","الدراسة الجامعية فقط"],
+["أهداف الهجرة القانونية الرئيسية","فرص عمل أفضل، والتعليم العالي، والرعاية الصحية المتطورة","الإقامة غير الرسمية، والتهريب","الترحيل والاعتقال","العمل بأجور متدنية"],
+["دول يقصدها المهاجر القانوني لمواصلة التعليم العالي","دول تقدم برامج تعليمية متقدمة","دول بلا جامعات","دول لا تمنح التأشيرات","دول ذات مناخ بارد فقط"],
+["سبب لجوء المهاجرين غير القانونيين إلى هذا القرار","الظروف الاقتصادية والاجتماعية القاسية والبطالة وعدم توفر فرص عمل مناسبة","الرغبة في السياحة","كثرة فرص الشغل بالمغرب","تشجيع الحكومة"],
+["وصف الدراسة لقرار الهجرة غير القانونية","غالباً ما يُجبرون عليه بسبب الظروف القاسية","قرار ترفيهي","قرار بلا دوافع","قرار قانوني بحت"],
+["من العوامل القوية الدافعة للهجرة داخل المجتمع المغربي","التفاوتات الاجتماعية والاقتصادية بين المدن والبوادي أو داخل المدن","التساوي التام بين المدن والبوادي","غياب الفقر","وفرة الخدمات في البوادي"],
+["ما يسعى إليه كثيرون بالهجرة من التفاوتات","الهروب من الفقر والتهميش وما يترتب عنهما","البحث عن مزيد من التهميش","الحفاظ على الوضع القائم","زيادة الضرائب"],
+["العوامل الاجتماعية والنفسية في دفع الشباب إلى الهجرة","السعي إلى الاستقلال المادي والاجتماعي والبحث عن الذات في مجتمعات أخرى","الخوف من السفر","الرغبة في البقاء مع الأسرة","غياب أي دافع نفسي"],
+["صعوبات المهاجرين القانونيين الثقافية","صعوبة الاندماج والتأقلم مع الثقافة والعادات والتقاليد المختلفة","سهولة الاندماج التام","غياب الفروق الثقافية","التأقلم الفوري"],
+["التمييز الذي يعاني منه المهاجرون القانونيون","التمييز العنصري بسبب الدين أو الثقافة أو الجنسية","المساواة التامة","امتيازات خاصة","غياب أي تمييز"],
+["من العقبات الإدارية أمام المهاجرين القانونيين","التكاليف المرتفعة لإجراءات الحصول على الإقامة أو تجديدها","مجانية الإقامة","سهولة التجديد التلقائي","غياب المتطلبات القانونية"],
+["وصف المتطلبات القانونية للهجرة القانونية","معقدة ومرهقة وتستغرق وقتاً طويلاً","بسيطة وسريعة","مجانية","غير موجودة"],
+["الضغوط الاجتماعية على المهاجرين القانونيين","الناتجة عن العيش بعيداً عن الأسرة والوطن","الناتجة عن القرب من الأسرة","الناتجة عن كثرة الأصدقاء","الناتجة عن وفرة الراحة"],
+["صعوبة مهنية يواجهها المهاجرون القانونيون","العثور على فرص عمل تتناسب مع مؤهلاتهم","كثرة العروض المناسبة","الإفراط في الأجور","غياب أي شروط"],
+["أخطر ما يواجهه المهاجرون غير الشرعيين","خطر الاعتقال والترحيل","خطر الشهرة","خطر فقدان الجنسية فقط","خطر الغرامة الجمركية"],
+["الحالة النفسية للمهاجرين غير الشرعيين","الخوف وعدم الاستقرار","الاطمئنان التام","الاستقرار الدائم","الشعور بالامتيازات"],
+["الصعوبات الاقتصادية للمهاجرين غير الشرعيين","العمل في وظائف غير مستقرة وبأجور متدنية","العمل في وظائف مستقرة وبأجور عالية","الإعفاء من العمل","الحصول على إقامة تلقائية"],
+["وصف الخاتمة للهجرة قانونية كانت أم غير قانونية","خيار محفوف بالتحديات والمخاطر","خيار خالٍ من المخاطر","خيار إجباري قانونياً","خيار مضمون النجاح"],
+["ما يدفع المغاربة إلى الهجرة رغم المخاطر حسب الخاتمة","السعي لتحسين الظروف المعيشية","السعي إلى المخاطرة وحدها","فرض الدولة للهجرة","تقليد الآخرين فقط"],
+["أمل المهاجرين المغاربة حسب الخاتمة","تحسن الأوضاع الاقتصادية والاجتماعية في بلدهم لتجنب الهجرة","البقاء بالخارج نهائياً","زيادة التضييق على الهجرة","إلغاء الحدود"],
+["من تواجههم تحديات الاندماج والتمييز","المهاجرون القانونيون","المهاجرون غير الشرعيين فقط","السياح فقط","الطلبة المحليون"],
+["من تواجههم خطر الاعتقال والترحيل","المهاجرون غير الشرعيون","المهاجرون القانونيون","حاملو الإقامة الدائمة","المستثمرون الأجانب"]
+];
+const migrFacts = migrRaw.map((r) => ({ topic: r[0], correct: r[1], wrong: [r[2], r[3], r[4]], note: 'الإجابة الصحيحة: ' + r[1] + '.' }));
+function buildMigrQuestionBank() {
+  return migrFacts.flatMap((fact, factIndex) => stems.map((stem, variantIndex) => {
+    const shift = (factIndex + variantIndex) % 4;
+    const options = [fact.correct, ...fact.wrong];
+    const rotated = options.slice(shift).concat(options.slice(0, shift));
+    return { q: stem.replace('{topic}', fact.topic), options: rotated, answer: (4 - shift) % 4, note: fact.note };
+  }));
+}
+class MigrQuiz {
+  constructor() {
+    this.questions = buildMigrQuestionBank();
+    this.batchCount = Math.ceil(this.questions.length / BATCH_SIZE);
+    this.batch = 0; this.current = 0; this.score = 0; this.answered = false;
+    this.content = document.querySelector('#migr-quiz-content');
+    this.next = document.querySelector('#migr-next-btn');
+    this.restart = document.querySelector('#migr-restart-btn');
+    this.result = document.querySelector('#migr-quiz-result');
+    this.count = document.querySelector('#migr-question-count');
+    this.scoreLabel = document.querySelector('#migr-score-label');
+    this.progress = document.querySelector('#migr-progress-bar');
+    this.summary = document.querySelector('#migr-batch-summary');
+    this.selector = document.querySelector('#migr-batch-select');
+    this.questionsForBatch = [];
+    this.selector?.addEventListener('click', (event) => { const button = event.target.closest('.batch-button'); if (button) this.setBatch(Number(button.dataset.batch)); });
+    this.next?.addEventListener('click', () => { if (!this.answered) return; if (this.current < this.questionsForBatch.length - 1) { this.current += 1; this.render(); } else this.showResult(); });
+    this.restart?.addEventListener('click', () => { this.current = 0; this.score = 0; this.render(); });
+    this.setBatch(0);
+  }
+  setBatch(batch) { this.batch = batch; this.current = 0; this.score = 0; this.questionsForBatch = this.questions.slice(batch * BATCH_SIZE, (batch + 1) * BATCH_SIZE); this.selector?.querySelectorAll('.batch-button').forEach((button) => button.classList.toggle('active', Number(button.dataset.batch) === batch)); if (this.summary) this.summary.textContent = `الدفعة ${batch + 1} · 50 سؤالاً`; this.render(); }
+  render() {
+    this.answered = false; this.next.disabled = true; this.next.hidden = false; this.restart.hidden = true; this.result.hidden = true;
+    const item = this.questionsForBatch[this.current];
+    this.count.innerHTML = `السؤال ${String(this.current + 1).padStart(2, '0')} <b>/ ${this.questionsForBatch.length}</b>`; this.scoreLabel.textContent = `النقاط: ${this.score}`; this.progress.style.width = `${((this.current + 1) / this.questionsForBatch.length) * 100}%`;
+    this.content.innerHTML = `<span class="question-tag">الدفعة ${this.batch + 1} من ${this.batchCount} · سؤال ${String(this.current + 1).padStart(2, '0')}</span><h3 class="question-text">${item.q}</h3><div class="options" role="radiogroup" aria-label="اختيارات السؤال">${item.options.map((option, index) => `<button class="option" type="button" data-index="${index}" role="radio"><span class="option-letter">${letters[index]}</span><span>${option}</span></button>`).join('')}</div>`;
+    this.content.querySelectorAll('.option').forEach((button) => button.addEventListener('click', () => this.choose(Number(button.dataset.index))));
+  }
+  choose(selected) {
+    if (this.answered) return; this.answered = true; const item = this.questionsForBatch[this.current]; const buttons = [...this.content.querySelectorAll('.option')];
+    buttons.forEach((button, index) => { button.disabled = true; if (index === item.answer) button.classList.add('correct'); if (index === selected && selected !== item.answer) button.classList.add('wrong'); });
+    const good = selected === item.answer; if (good) this.score += 1; this.scoreLabel.textContent = `النقاط: ${this.score}`;
+    const feedback = document.createElement('div'); feedback.className = `feedback ${good ? 'good' : 'bad'}`; feedback.innerHTML = `<strong>${good ? 'إجابة صحيحة' : 'ليست الإجابة الصحيحة'}</strong> — ${item.note}`; this.content.appendChild(feedback);
+    this.next.disabled = false; this.next.innerHTML = this.current === this.questionsForBatch.length - 1 ? 'عرض نتيجة الدفعة <span>↙</span>' : 'السؤال التالي <span>←</span>';
+  }
+  showResult() { this.content.innerHTML = ''; this.next.hidden = true; this.restart.hidden = false; this.progress.style.width = '100%'; this.count.textContent = `اكتملت الدفعة ${this.batch + 1}`; this.scoreLabel.textContent = `النقاط: ${this.score}`; const percentage = Math.round((this.score / this.questionsForBatch.length) * 100); const title = percentage >= 80 ? 'إتقان رائع' : percentage >= 60 ? 'أداء جيد' : 'بداية موفقة'; this.result.hidden = false; this.result.innerHTML = `<div class="result-ring"><div><strong>${this.score}/${this.questionsForBatch.length}</strong><small>${percentage}%</small></div></div><h3>${title}</h3><p>يمكنك إعادة هذه الدفعة أو اختيار دفعة أخرى من الأعلى.</p>`; }
+}
+
+
+
+const migrQuiz = new MigrQuiz();
+
+function showTopic(view, target) {
+  const home = document.querySelector('#home-view'); const customs = document.querySelector('#customs-view'); const digital = document.querySelector('#digital-view'); const uniform = document.querySelector('#uniform-view'); const inflation = document.querySelector('#inflation-view'); const region = document.querySelector('#region-view'); const migr = document.querySelector('#migr-view');
+  home.hidden = view !== 'home'; customs.hidden = view !== 'customs'; digital.hidden = view !== 'digital'; uniform.hidden = view !== 'uniform'; inflation.hidden = view !== 'inflation'; region.hidden = view !== 'region'; migr.hidden = view !== 'migr';
+  if (view === 'home') history.replaceState(null, '', '#home'); else history.replaceState(null, '', `#${view}`);
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  if (target) setTimeout(() => document.querySelector(target)?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120);
+}
+
+document.querySelectorAll('[data-topic]').forEach((button) => button.addEventListener('click', () => showTopic(button.dataset.topic)));
+document.querySelectorAll('[data-view-link]').forEach((link) => link.addEventListener('click', (event) => { event.preventDefault(); const target = link.getAttribute('href') === '#quiz' ? '#quiz' : null; showTopic(link.dataset.viewLink, target); }));
+window.addEventListener('hashchange', () => { const hash = window.location.hash; if (hash === '#migr') showTopic('migr'); else if (hash === '#region') showTopic('region'); else if (hash === '#digital') showTopic('digital'); else if (hash === '#uniform') showTopic('uniform'); else if (hash === '#inflation') showTopic('inflation'); else if (hash === '#customs' || hash === '#quiz') showTopic('customs', hash === '#quiz' ? '#quiz' : null); else if (hash === '#home') showTopic('home'); });
+
+const initialHash = window.location.hash;
+if (initialHash === '#migr') showTopic('migr'); else if (initialHash === '#region') showTopic('region'); else if (initialHash === '#digital') showTopic('digital'); else if (initialHash === '#uniform') showTopic('uniform'); else if (initialHash === '#inflation') showTopic('inflation'); else if (initialHash === '#customs' || initialHash === '#quiz') showTopic('customs', initialHash === '#quiz' ? '#quiz' : null); else showTopic('home');
+</script>
+  </body>
+</html>
